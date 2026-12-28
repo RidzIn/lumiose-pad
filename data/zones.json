@@ -1,0 +1,979 @@
+[
+  {
+    "id": "prism-tower",
+    "name": "Prism Tower (Centrico Plaza)",
+    "name_ru": "Призм-Тауэр (Центрико-Плаза)",
+    "type": "landmark",
+    "sector": "Center",
+    "x": 50.0,
+    "y": 50.0,
+    "unlock": "Старт",
+    "desc": "Сердце Люмиос-Сити. В постгейме вокруг площади открывается финальная Wild Zone 20, а сюжетные кульминации Z-A связаны именно с башней и Zygarde.",
+    "spawns": [],
+    "unlock_en": "Start",
+    "desc_en": "Heart of Lumiose City. In postgame, the final Wild Zone 20 opens around the plaza, and the climax of Z-A revolves around Prism Tower and Zygarde."
+  },
+  {
+    "id": "lumiose-station",
+    "name": "Lumiose Station",
+    "name_ru": "Вокзал Люмиос",
+    "type": "landmark",
+    "sector": "Vert",
+    "x": 50.0,
+    "y": 93.0,
+    "unlock": "Старт",
+    "desc": "Место прибытия в Люмиос-Сити. Отсюда начинается путь к Отелю Z и выбор стартового покемона (Chikorita, Tepig или Totodile).",
+    "spawns": [],
+    "unlock_en": "Start",
+    "desc_en": "Arrival point in Lumiose City. From here you head to Hotel Z and pick your starter Pokémon (Chikorita, Tepig, or Totodile)."
+  },
+  {
+    "id": "hotel-z",
+    "name": "Hotel Z",
+    "name_ru": "Отель Z (База AZ)",
+    "type": "landmark",
+    "sector": "Vert",
+    "x": 56.5,
+    "y": 78.0,
+    "unlock": "Миссия 1",
+    "desc": "Главная база героя и AZ (с Eternal Flower Floette). Отдых, смена дня и ночи, сюжетные брифинги и доступ к Z-A Royale.",
+    "spawns": [],
+    "unlock_en": "Mission 1",
+    "desc_en": "Main base for you and AZ (with Eternal Flower Floette). Rest, switch day/night, get story briefings, and access Z-A Royale."
+  },
+  {
+    "id": "quasartico",
+    "name": "Quasartico Inc.",
+    "name_ru": "Корпорация Quasartico",
+    "type": "landmark",
+    "sector": "Magenta",
+    "x": 34.0,
+    "y": 38.0,
+    "unlock": "Миссия 4",
+    "desc": "Штаб-квартира проекта перепланировки Люмиоса. Обмен Mega Shards на 34 Мега-камня и конфеты XP!",
+    "spawns": [],
+    "items": [
+      {
+        "name": "Exp. Candy S / M / L",
+        "price": "8 / 30 / 100 Shards",
+        "note": "Удобно докачивать покемонов до эволюции",
+        "name_en": "Exp. Candy S / M / L",
+        "price_en": "8 / 30 / 100 Shards",
+        "note_en": "Handy for leveling Pokémon up to evolution"
+      },
+      {
+        "name": "Мега-камни (180 Shards): Pidgeotite, Manectite, Houndoominite, Audinite, Lopunnite, Sablenite, Sharpedonite",
+        "price": "180 Shards",
+        "note": "7 камней — открываются рано",
+        "name_en": "Mega Stones (180 Shards): Pidgeotite, Manectite, Houndoominite, Audinite, Lopunnite, Sablenite, Sharpedonite",
+        "price_en": "180 Shards",
+        "note_en": "7 stones — unlock early"
+      },
+      {
+        "name": "Мега-камни (240 Shards): Gyaradosite, Lucarionite, Heracronite, Aerodactylite, Gardevoirite, Galladite, Scolipite, Skarmorite, Clefablite и др.",
+        "price": "240 Shards",
+        "note": "17 камней (полный список во вкладке Мега-эволюции)",
+        "name_en": "Mega Stones (240 Shards): Gyaradosite, Lucarionite, Heracronite, Aerodactylite, Gardevoirite, Galladite, Scolipite, Skarmorite, Clefablite, etc.",
+        "price_en": "240 Shards",
+        "note_en": "17 stones (full list in Mega Evolutions tab)"
+      },
+      {
+        "name": "Мега-камни (360 Shards): Alakazite, Excadrite, Chandelurite, Aggronite, Salamencite, Metagrossite, Drampanite + Greninjite / Delphoxite / Chesnaughtite",
+        "price": "360 Shards",
+        "note": "10 элитных камней",
+        "name_en": "Mega Stones (360 Shards): Alakazite, Excadrite, Chandelurite, Aggronite, Salamencite, Metagrossite, Drampanite + Greninjite / Delphoxite / Chesnaughtite",
+        "price_en": "360 Shards",
+        "note_en": "10 elite Mega Stones"
+      },
+      {
+        "name": "Power-предметы (Weight, Bracer, Belt, Lens, Band, Anklet)",
+        "price": "180 Shards",
+        "note": "Качают EV (+8 EV за бой в нужный стат)",
+        "name_en": "Power Items (Weight, Bracer, Belt, Lens, Band, Anklet)",
+        "price_en": "180 Shards",
+        "note_en": "Train EVs (+8 EV per battle in the matching stat)"
+      }
+    ],
+    "unlock_en": "Mission 4",
+    "desc_en": "Headquarters of the Lumiose Urban Redevelopment Plan. Exchange Mega Shards for 34 Mega Stones and Exp. Candies!"
+  },
+  {
+    "id": "stone-emporium",
+    "name": "Stone Emporium (Vernal Ave)",
+    "name_ru": "Лавка Камней (Мега-камни)",
+    "type": "mega",
+    "sector": "Vert",
+    "x": 48.5,
+    "y": 84.0,
+    "unlock": "Миссия 5",
+    "desc": "Ключевой магазин на Vernal Avenue: все 10 камней эволюции, 3 окаменелости (Tyrunt, Amaura, Aerodactyl) и 13 Мега-камней за деньги!",
+    "spawns": [],
+    "items": [
+      {
+        "name": "Все 10 камней эволюции (Fire, Water, Thunder, Leaf, Sun, Moon, Shiny, Dusk, Dawn, Ice)",
+        "price": "3 000 ₽",
+        "note": "Использовать из сумки на покемоне (не давать в руки!)",
+        "name_en": "All 10 Evolution Stones (Fire, Water, Thunder, Leaf, Sun, Moon, Shiny, Dusk, Dawn, Ice)",
+        "price_en": "3,000 ₽",
+        "note_en": "Use directly from Bag on Pokémon (do not hold!)"
+      },
+      {
+        "name": "Jaw Fossil (Tyrunt) / Sail Fossil (Amaura)",
+        "price": "20 000 ₽",
+        "note": "Воскрешаются в Pokémon Research Lab",
+        "name_en": "Jaw Fossil (Tyrunt) / Sail Fossil (Amaura)",
+        "price_en": "20,000 ₽",
+        "note_en": "Restore at Pokémon Research Lab"
+      },
+      {
+        "name": "Old Amber (Aerodactyl)",
+        "price": "30 000 ₽",
+        "note": "Воскрешается в Pokémon Research Lab",
+        "name_en": "Old Amber (Aerodactyl)",
+        "price_en": "30,000 ₽",
+        "note_en": "Restore at Pokémon Research Lab"
+      },
+      {
+        "name": "Мега-камни (50k): Gengarite, Medichamite, Abomasite, Scizorite",
+        "price": "50 000 ₽",
+        "note": "Открываются по сюжету",
+        "name_en": "Mega Stones (50k): Gengarite, Medichamite, Abomasite, Scizorite",
+        "price_en": "50,000 ₽",
+        "note_en": "Unlock via story progression"
+      },
+      {
+        "name": "Мега-камни (70k): Garchompite, Steelixite, Kangaskhanite",
+        "price": "70 000 ₽",
+        "note": "Открываются по сюжету",
+        "name_en": "Mega Stones (70k): Garchompite, Steelixite, Kangaskhanite",
+        "price_en": "70,000 ₽",
+        "note_en": "Unlock via story progression"
+      },
+      {
+        "name": "Мега-камни (100k): Charizardite X/Y, Blastoisinite + стартовики (постгейм)",
+        "price": "100 000 ₽",
+        "note": "Meganiumite / Emboarite / Feraligite — постгейм",
+        "name_en": "Mega Stones (100k): Charizardite X/Y, Blastoisinite + starters (postgame)",
+        "price_en": "100,000 ₽",
+        "note_en": "Meganiumite / Emboarite / Feraligite — postgame"
+      }
+    ],
+    "unlock_en": "Mission 5",
+    "desc_en": "Key shop on Vernal Avenue: all 10 Evolution Stones, 3 Fossils (Tyrunt, Amaura, Aerodactyl), and 13 Mega Stones for Pokédollars!"
+  },
+  {
+    "id": "za-royale-hub",
+    "name": "Z-A Royale Night Arena",
+    "name_ru": "Ночная арена Z-A Royale",
+    "type": "alpha",
+    "sector": "Rouge",
+    "x": 50.0,
+    "y": 27.5,
+    "unlock": "Ночью",
+    "desc": "Ночные боевые зоны (Battle Zones) в Люмиосе: зарабатывай билеты претендента и поднимайся с ранга Z до ранга A. Отличный фарм денег и XP!",
+    "spawns": [],
+    "unlock_en": "At Night",
+    "desc_en": "Nighttime Battle Zones across Lumiose: earn Challenger's Tickets and climb from Rank Z to Rank A. Great for farming money and XP!"
+  },
+  {
+    "id": "wz-1",
+    "name": "Wild Zone 1",
+    "name_ru": "Дикая зона 1",
+    "type": "wild",
+    "sector": "Vert",
+    "x": 63.0,
+    "y": 85.0,
+    "unlock": "Миссия 3",
+    "desc": "Первая дикая зона в южном секторе Vert. Идеальна для стартовых поимок и прокачки первых уровней.",
+    "spawns": [
+      {
+        "slug": "bunnelby"
+      },
+      {
+        "slug": "fletchling"
+      },
+      {
+        "slug": "mareep"
+      },
+      {
+        "slug": "pidgey"
+      },
+      {
+        "slug": "scatterbug"
+      },
+      {
+        "slug": "weedle"
+      },
+      {
+        "slug": "pichu"
+      }
+    ],
+    "unlock_en": "Mission 3",
+    "desc_en": "First Wild Zone in southern Vert Sector. Ideal for early catches and leveling up."
+  },
+  {
+    "id": "wz-2",
+    "name": "Wild Zone 2",
+    "name_ru": "Дикая зона 2",
+    "type": "wild",
+    "sector": "Vert",
+    "x": 62.5,
+    "y": 67.5,
+    "unlock": "Миссия 5",
+    "desc": "Парковая зона с водоёмом в Vert Sector. Ночью появляется редкий Staryu, в воде плавает Magikarp.",
+    "spawns": [
+      {
+        "slug": "budew"
+      },
+      {
+        "slug": "magikarp"
+      },
+      {
+        "slug": "patrat"
+      },
+      {
+        "slug": "binacle"
+      },
+      {
+        "slug": "staryu",
+        "note": "Ночь",
+        "note_en": "Night"
+      },
+      {
+        "slug": "kakuna"
+      }
+    ],
+    "unlock_en": "Mission 5",
+    "desc_en": "Park zone with a pond in Vert Sector. Rare Staryu appears at night; Magikarp swims in the water."
+  },
+  {
+    "id": "wz-3",
+    "name": "Wild Zone 3",
+    "name_ru": "Дикая зона 3",
+    "type": "wild",
+    "sector": "Rouge",
+    "x": 57.5,
+    "y": 14.5,
+    "unlock": "Миссия 5",
+    "desc": "Северный парк в Rouge Sector. Ранний доступ к Pikachu, Litleo, Pancham и Espurr.",
+    "spawns": [
+      {
+        "slug": "pikachu"
+      },
+      {
+        "slug": "fletchling"
+      },
+      {
+        "slug": "litleo"
+      },
+      {
+        "slug": "flabebe"
+      },
+      {
+        "slug": "skiddo"
+      },
+      {
+        "slug": "pancham"
+      },
+      {
+        "slug": "espurr"
+      }
+    ],
+    "unlock_en": "Mission 5",
+    "desc_en": "Northern park in Rouge Sector. Early access to Pikachu, Litleo, Pancham, and Espurr."
+  },
+  {
+    "id": "wz-4",
+    "name": "Wild Zone 4",
+    "name_ru": "Дикая зона 4",
+    "type": "wild",
+    "sector": "Rouge",
+    "x": 40.5,
+    "y": 14.0,
+    "unlock": "Миссия 5",
+    "desc": "Кладбище/парк на северо-западе Rouge. Ночью здесь можно поймать топового Honedge (Aegislash) и Gastly!",
+    "spawns": [
+      {
+        "slug": "ekans"
+      },
+      {
+        "slug": "gastly"
+      },
+      {
+        "slug": "spinarak"
+      },
+      {
+        "slug": "patrat"
+      },
+      {
+        "slug": "spewpa"
+      },
+      {
+        "slug": "honedge",
+        "note": "Ночь",
+        "note_en": "Night"
+      }
+    ],
+    "unlock_en": "Mission 5",
+    "desc_en": "Cemetery/park in northwest Rouge. At night you can catch top-tier Honedge (Aegislash) and Gastly!"
+  },
+  {
+    "id": "wz-5",
+    "name": "Wild Zone 5",
+    "name_ru": "Дикая зона 5",
+    "type": "wild",
+    "sector": "Bleu",
+    "x": 35.5,
+    "y": 68.5,
+    "unlock": "Миссия 5",
+    "desc": "Каналы и аллеи в Bleu Sector. Водятся Abra (Alakazam!), Electrike (Mega Manectric) и Venipede (Mega Scolipede!).",
+    "spawns": [
+      {
+        "slug": "pidgey"
+      },
+      {
+        "slug": "pidgeotto"
+      },
+      {
+        "slug": "abra"
+      },
+      {
+        "slug": "bellsprout"
+      },
+      {
+        "slug": "electrike"
+      },
+      {
+        "slug": "patrat"
+      },
+      {
+        "slug": "venipede"
+      },
+      {
+        "slug": "whirlipede"
+      },
+      {
+        "slug": "bunnelby"
+      },
+      {
+        "slug": "fletchling"
+      },
+      {
+        "slug": "fletchinder"
+      },
+      {
+        "slug": "binacle"
+      }
+    ],
+    "unlock_en": "Mission 5",
+    "desc_en": "Canals and alleys in Bleu Sector. Home to Abra (Alakazam!), Electrike (Mega Manectric), and Venipede (Mega Scolipede!)."
+  },
+  {
+    "id": "wz-6",
+    "name": "Wild Zone 6",
+    "name_ru": "Дикая зона 6",
+    "type": "wild",
+    "sector": "Jaune",
+    "x": 79.5,
+    "y": 32.0,
+    "unlock": "Миссия 5",
+    "desc": "Восточный квартал Jaune Sector. Отличный спот для Houndour/Houndoom, Swablu (Mega Altaria) и Meditite (днём).",
+    "spawns": [
+      {
+        "slug": "pikachu"
+      },
+      {
+        "slug": "magikarp"
+      },
+      {
+        "slug": "flaaffy"
+      },
+      {
+        "slug": "houndour"
+      },
+      {
+        "slug": "houndoom"
+      },
+      {
+        "slug": "meditite",
+        "note": "День",
+        "note_en": "Day"
+      },
+      {
+        "slug": "swablu"
+      },
+      {
+        "slug": "buneary"
+      },
+      {
+        "slug": "binacle"
+      }
+    ],
+    "unlock_en": "Mission 5",
+    "desc_en": "Eastern quarter of Jaune Sector. Great spot for Houndour/Houndoom, Swablu (Mega Altaria), and Meditite (day)."
+  },
+  {
+    "id": "wz-7",
+    "name": "Wild Zone 7",
+    "name_ru": "Дикая зона 7",
+    "type": "wild",
+    "sector": "Magenta",
+    "x": 28.0,
+    "y": 43.0,
+    "unlock": "Миссия 9–10",
+    "desc": "Площадь Magenta Plaza. Много редких покемонов с Мегами: Audino, Shuppet (ночь), Gastly, Roselia.",
+    "spawns": [
+      {
+        "slug": "kakuna"
+      },
+      {
+        "slug": "gastly"
+      },
+      {
+        "slug": "roselia"
+      },
+      {
+        "slug": "shuppet",
+        "note": "Ночь",
+        "note_en": "Night"
+      },
+      {
+        "slug": "hippopotas",
+        "note": "День",
+        "note_en": "Day"
+      },
+      {
+        "slug": "audino"
+      },
+      {
+        "slug": "vanillite"
+      },
+      {
+        "slug": "fletchinder"
+      },
+      {
+        "slug": "floette"
+      }
+    ],
+    "unlock_en": "Mission 9–10",
+    "desc_en": "Magenta Plaza. Lots of rare Mega-eligible Pokémon: Audino, Shuppet (night), Gastly, and Roselia."
+  },
+  {
+    "id": "wz-8",
+    "name": "Wild Zone 8",
+    "name_ru": "Дикая зона 8",
+    "type": "wild",
+    "sector": "Jaune",
+    "x": 72.5,
+    "y": 42.5,
+    "unlock": "Миссия 9–10",
+    "desc": "Песчаная/земляная арена в Jaune Sector. Обязательно загляни за Gible (Mega Garchomp!) и Drilbur (новый Mega Excadrill!).",
+    "spawns": [
+      {
+        "slug": "machop"
+      },
+      {
+        "slug": "numel"
+      },
+      {
+        "slug": "camerupt"
+      },
+      {
+        "slug": "gible"
+      },
+      {
+        "slug": "drilbur"
+      },
+      {
+        "slug": "sandile"
+      },
+      {
+        "slug": "krokorok"
+      }
+    ],
+    "unlock_en": "Mission 9–10",
+    "desc_en": "Sandy ground arena in Jaune Sector. Don't miss Gible (Mega Garchomp!) and Drilbur (new Mega Excadrill!)."
+  },
+  {
+    "id": "wz-9",
+    "name": "Wild Zone 9",
+    "name_ru": "Дикая зона 9",
+    "type": "wild",
+    "sector": "Magenta",
+    "x": 16.5,
+    "y": 54.0,
+    "unlock": "Миссия 9–10",
+    "desc": "Западный квартал Magenta. Сразу 4 крутых Мега-кандидата: Kadabra, Sableye, Mawile и Manectric.",
+    "spawns": [
+      {
+        "slug": "kadabra"
+      },
+      {
+        "slug": "sableye"
+      },
+      {
+        "slug": "mawile"
+      },
+      {
+        "slug": "fletchinder"
+      },
+      {
+        "slug": "espurr"
+      },
+      {
+        "slug": "meowstic"
+      },
+      {
+        "slug": "carbink"
+      },
+      {
+        "slug": "manectric"
+      }
+    ],
+    "unlock_en": "Mission 9–10",
+    "desc_en": "Western quarter of Magenta. Four strong Mega candidates in one spot: Kadabra, Sableye, Mawile, and Manectric."
+  },
+  {
+    "id": "wz-10",
+    "name": "Wild Zone 10",
+    "name_ru": "Дикая зона 10",
+    "type": "wild",
+    "sector": "Bleu",
+    "x": 23.0,
+    "y": 73.0,
+    "unlock": "Миссия 9–10",
+    "desc": "Водная зона в Bleu Sector. Здесь ловится Tynamo (новый Mega Eelektross!), Carvanha/Sharpedo и Slowpoke.",
+    "spawns": [
+      {
+        "slug": "slowpoke"
+      },
+      {
+        "slug": "staryu"
+      },
+      {
+        "slug": "carvanha"
+      },
+      {
+        "slug": "tynamo"
+      },
+      {
+        "slug": "bellsprout"
+      },
+      {
+        "slug": "sharpedo"
+      },
+      {
+        "slug": "watchog"
+      },
+      {
+        "slug": "arbok"
+      }
+    ],
+    "unlock_en": "Mission 9–10",
+    "desc_en": "Waterfront zone in Bleu Sector. Catch Tynamo (new Mega Eelektross!), Carvanha/Sharpedo, and Slowpoke."
+  },
+  {
+    "id": "wz-11",
+    "name": "Wild Zone 11",
+    "name_ru": "Дикая зона 11",
+    "type": "wild",
+    "sector": "Vert",
+    "x": 81.5,
+    "y": 67.0,
+    "unlock": "Миссия 14–15",
+    "desc": "Набережная на востоке Vert Sector. Водятся Gyarados, Clauncher и Inkay (новый Mega Malamar!).",
+    "spawns": [
+      {
+        "slug": "slowpoke"
+      },
+      {
+        "slug": "gyarados"
+      },
+      {
+        "slug": "clauncher"
+      },
+      {
+        "slug": "furfrou"
+      },
+      {
+        "slug": "inkay"
+      },
+      {
+        "slug": "stunfisk"
+      }
+    ],
+    "unlock_en": "Mission 14–15",
+    "desc_en": "Promenade in eastern Vert Sector. Features Gyarados, Clauncher, and Inkay (new Mega Malamar!)."
+  },
+  {
+    "id": "wz-12",
+    "name": "Wild Zone 12",
+    "name_ru": "Дикая зона 12",
+    "type": "wild",
+    "sector": "Bleu",
+    "x": 36.5,
+    "y": 84.5,
+    "unlock": "Миссия 14",
+    "desc": "Ледяной сквер на юге Bleu Sector. Водятся Snorunt (Glalie/Froslass), Snover (Mega Abomasnow), Bergmite, Machoke.",
+    "spawns": [
+      {
+        "slug": "delibird"
+      },
+      {
+        "slug": "machop"
+      },
+      {
+        "slug": "snover"
+      },
+      {
+        "slug": "bergmite"
+      },
+      {
+        "slug": "vanillite"
+      },
+      {
+        "slug": "gogoat"
+      },
+      {
+        "slug": "snorunt"
+      },
+      {
+        "slug": "machoke"
+      }
+    ],
+    "unlock_en": "Mission 14",
+    "desc_en": "Icy square in southern Bleu Sector. Features Snorunt (Glalie/Froslass), Snover (Mega Abomasnow), Bergmite, and Machoke."
+  },
+  {
+    "id": "wz-13",
+    "name": "Wild Zone 13",
+    "name_ru": "Дикая зона 13",
+    "type": "wild",
+    "sector": "Rouge",
+    "x": 63.0,
+    "y": 7.5,
+    "unlock": "Миссия 14",
+    "desc": "Северный сад жуков в Rouge Sector. Редкие Heracross, Pinsir, Scyther (ночь) и Phantump (ночь).",
+    "spawns": [
+      {
+        "slug": "phantump",
+        "note": "Ночь",
+        "note_en": "Night"
+      },
+      {
+        "slug": "vivillon",
+        "note": "День",
+        "note_en": "Day"
+      },
+      {
+        "slug": "heracross"
+      },
+      {
+        "slug": "pinsir"
+      },
+      {
+        "slug": "weepinbell",
+        "note": "День",
+        "note_en": "Day"
+      },
+      {
+        "slug": "scyther",
+        "note": "Ночь",
+        "note_en": "Night"
+      }
+    ],
+    "unlock_en": "Mission 14",
+    "desc_en": "Northern bug garden in Rouge Sector. Rare Heracross, Pinsir, Scyther (night), and Phantump (night)."
+  },
+  {
+    "id": "wz-14",
+    "name": "Wild Zone 14",
+    "name_ru": "Дикая зона 14",
+    "type": "wild",
+    "sector": "Magenta",
+    "x": 20.0,
+    "y": 29.0,
+    "unlock": "Миссия 19",
+    "desc": "Индустриальная зона на севере Magenta. Топ стальных/земляных: Excadrill, Aron/Lairon (Mega Aggron), Onix (Mega Steelix).",
+    "spawns": [
+      {
+        "slug": "heliolisk",
+        "note": "Солнце/День",
+        "note_en": "Sun/Day"
+      },
+      {
+        "slug": "drilbur"
+      },
+      {
+        "slug": "onix"
+      },
+      {
+        "slug": "aron"
+      },
+      {
+        "slug": "excadrill"
+      },
+      {
+        "slug": "lairon"
+      },
+      {
+        "slug": "emolga"
+      }
+    ],
+    "unlock_en": "Mission 19",
+    "desc_en": "Industrial zone in northern Magenta. Top Steel/Ground types: Excadrill, Aron/Lairon (Mega Aggron), and Onix (Mega Steelix)."
+  },
+  {
+    "id": "wz-15",
+    "name": "Wild Zone 15",
+    "name_ru": "Дикая зона 15",
+    "type": "wild",
+    "sector": "Jaune",
+    "x": 85.0,
+    "y": 48.0,
+    "unlock": "Миссия 19",
+    "desc": "Восточный сквер в Jaune. Главная цель — Larvitar (Mega Tyranitar!), Haunter (ночь) и Scolipede (днём).",
+    "spawns": [
+      {
+        "slug": "pumpkaboo"
+      },
+      {
+        "slug": "shuppet",
+        "note": "Ночь",
+        "note_en": "Night"
+      },
+      {
+        "slug": "scolipede",
+        "note": "День",
+        "note_en": "Day"
+      },
+      {
+        "slug": "haunter",
+        "note": "Ночь",
+        "note_en": "Night"
+      },
+      {
+        "slug": "whirlipede",
+        "note": "День",
+        "note_en": "Day"
+      },
+      {
+        "slug": "beedrill"
+      },
+      {
+        "slug": "larvitar"
+      }
+    ],
+    "unlock_en": "Mission 19",
+    "desc_en": "Eastern square in Jaune. Main target: Larvitar (Mega Tyranitar!), Haunter (night), and Scolipede (day)."
+  },
+  {
+    "id": "wz-16",
+    "name": "Wild Zone 16",
+    "name_ru": "Дикая зона 16",
+    "type": "wild",
+    "sector": "Bleu",
+    "x": 15.0,
+    "y": 65.0,
+    "unlock": "Миссия 24",
+    "desc": "Юго-западная зона Bleu. Здесь живёт стартовик Калоса Froakie (новый Mega Greninja!) + Falinks (новый Mega Falinks!) + Barbaracle.",
+    "spawns": [
+      {
+        "slug": "falinks"
+      },
+      {
+        "slug": "flaaffy"
+      },
+      {
+        "slug": "starmie",
+        "note": "Ночь",
+        "note_en": "Night"
+      },
+      {
+        "slug": "barbaracle"
+      },
+      {
+        "slug": "florges"
+      },
+      {
+        "slug": "froakie"
+      },
+      {
+        "slug": "medicham"
+      }
+    ],
+    "unlock_en": "Mission 24",
+    "desc_en": "Southwestern Bleu zone. Home to Kalos starter Froakie (new Mega Greninja!), Falinks (new Mega Falinks!), and Barbaracle."
+  },
+  {
+    "id": "wz-17",
+    "name": "Wild Zone 17",
+    "name_ru": "Дикая зона 17",
+    "type": "wild",
+    "sector": "Vert",
+    "x": 74.0,
+    "y": 82.0,
+    "unlock": "Миссия 24",
+    "desc": "Юго-восточный сектор Vert. Здесь водится Chespin (новый Mega Chesnaught!), Skarmory (новый Mega Skarmory!) и Lampent (Mega Chandelure!).",
+    "spawns": [
+      {
+        "slug": "chespin"
+      },
+      {
+        "slug": "diggersby"
+      },
+      {
+        "slug": "pyroar"
+      },
+      {
+        "slug": "mawile"
+      },
+      {
+        "slug": "skarmory"
+      },
+      {
+        "slug": "lampent"
+      },
+      {
+        "slug": "klefki"
+      }
+    ],
+    "unlock_en": "Mission 24",
+    "desc_en": "Southeastern Vert Sector. Features Chespin (new Mega Chesnaught!), Skarmory (new Mega Skarmory!), and Lampent (Mega Chandelure!)."
+  },
+  {
+    "id": "wz-18",
+    "name": "Wild Zone 18",
+    "name_ru": "Дикая зона 18",
+    "type": "wild",
+    "sector": "Magenta",
+    "x": 28.5,
+    "y": 21.0,
+    "unlock": "Миссия 30",
+    "desc": "Высокоуровневая зона Magenta. Драконы и огонь: Fennekin (новый Mega Delphox!), Bagon/Salamence, Altaria, Noivern!",
+    "spawns": [
+      {
+        "slug": "swablu"
+      },
+      {
+        "slug": "altaria"
+      },
+      {
+        "slug": "bagon"
+      },
+      {
+        "slug": "salamence"
+      },
+      {
+        "slug": "lopunny"
+      },
+      {
+        "slug": "fennekin"
+      },
+      {
+        "slug": "noibat"
+      },
+      {
+        "slug": "noivern"
+      }
+    ],
+    "unlock_en": "Mission 30",
+    "desc_en": "High-level Magenta zone. Dragons and Fire: Fennekin (new Mega Delphox!), Bagon/Salamence, Altaria, and Noivern!"
+  },
+  {
+    "id": "wz-19",
+    "name": "Wild Zone 19",
+    "name_ru": "Дикая зона 19",
+    "type": "wild",
+    "sector": "Jaune",
+    "x": 71.0,
+    "y": 21.0,
+    "unlock": "Миссия 30",
+    "desc": "Редкая элитная зона в Jaune Sector. Eevee, Drampa (новый Mega Drampa!), Clefairy (новый Mega Clefable!), Kangaskhan.",
+    "spawns": [
+      {
+        "slug": "clefairy"
+      },
+      {
+        "slug": "cleffa"
+      },
+      {
+        "slug": "eevee"
+      },
+      {
+        "slug": "furfrou"
+      },
+      {
+        "slug": "drampa"
+      },
+      {
+        "slug": "kangaskhan"
+      },
+      {
+        "slug": "audino"
+      }
+    ],
+    "unlock_en": "Mission 30",
+    "desc_en": "Rare elite zone in Jaune Sector. Eevee, Drampa (new Mega Drampa!), Clefairy (new Mega Clefable!), and Kangaskhan."
+  },
+  {
+    "id": "wz-20",
+    "name": "Wild Zone 20 (Centrico Endgame)",
+    "name_ru": "Дикая зона 20 (Эндгейм Центр)",
+    "type": "alpha",
+    "sector": "Center",
+    "x": 50.0,
+    "y": 56.5,
+    "unlock": "Миссия 38 (Постгейм)",
+    "desc": "Финальная эндгейм-зона вокруг Prism Tower! Все стартовики Канто и Z-A (Charmander, Squirtle, Bulbasaur, Chikorita, Tepig, Totodile), Lucario, Gardevoir, Malamar, Dragalge и Альфа-боссы!",
+    "spawns": [
+      {
+        "slug": "malamar"
+      },
+      {
+        "slug": "dragalge"
+      },
+      {
+        "slug": "charmander"
+      },
+      {
+        "slug": "tepig"
+      },
+      {
+        "slug": "lucario"
+      },
+      {
+        "slug": "hippowdon"
+      },
+      {
+        "slug": "squirtle"
+      },
+      {
+        "slug": "totodile"
+      },
+      {
+        "slug": "bulbasaur"
+      },
+      {
+        "slug": "roserade"
+      },
+      {
+        "slug": "gardevoir"
+      },
+      {
+        "slug": "chikorita"
+      },
+      {
+        "slug": "aggron"
+      },
+      {
+        "slug": "scrafty"
+      },
+      {
+        "slug": "garbodor"
+      }
+    ],
+    "unlock_en": "Mission 38 (Postgame)",
+    "desc_en": "Final endgame zone around Prism Tower! All Kanto & Z-A starters (Charmander, Squirtle, Bulbasaur, Chikorita, Tepig, Totodile), Lucario, Gardevoir, Malamar, Dragalge, and Alpha bosses!"
+  }
+]

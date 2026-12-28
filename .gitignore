@@ -1,0 +1,23 @@
+# Local user configuration & runtime state
+config.json
+achievements_state.json
+webview_data/
+
+# Downloaded Pokémon artwork sprites (run `uv run python scripts/fetch_sprites.py`)
+static/pokemon/
+
+# Build & Python artifacts
+.venv/
+.ruff_cache/
+__pycache__/
+*.py[cod]
+build_tmp/
+build/
+dist/
+*.spec
+Lumiose-Pad.exe
+*.log
+
+# IDE
+.vscode/
+*.code-workspace

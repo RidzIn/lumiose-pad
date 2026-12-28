@@ -1,0 +1,25 @@
+[project]
+name = "lumiose-pad"
+version = "0.1.0"
+description = "Interactive SAV9ZA save parser, live Lumiose City map, Pokédex, team builder, and achievement overlay for Pokémon Legends: Z-A"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "pywebview>=5.0",
+    "pystray>=0.19",
+    "pillow>=10.0",
+]
+
+[dependency-groups]
+dev = [
+    "pyinstaller>=6.0",
+    "ruff>=0.8",
+]
+
+[tool.ruff]
+line-length = 140
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I"]
+ignore = ["E501"]

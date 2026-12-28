@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lumiose-Pad — Карта Люмиос-Сити, Покедекс Z-A, Меги и гайды</title>
+<link rel="icon" href="/favicon.ico" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/static/vendor/leaflet.css" />
+<link rel="stylesheet" href="/static/lumiose-theme.css?v=7" />
+<script src="/static/vendor/leaflet.js"></script>
+</head>
+<body>
+
+<aside class="rotom-sidebar">
+  <div class="rotom-brand" onclick="switchView('map')">
+    <img src="/static/assets/lumiose_emblem.jpg" alt="Lumiose-Pad">
+    <div>
+      <div class="brand-title"><span>Lumiose-Pad</span><span class="brand-tag">Z-A</span></div>
+      <div class="brand-sub">Rotom Holo-Dex</div>
+    </div>
+    <div class="dex-status-dots" aria-hidden="true">
+      <span style="background:var(--accent);"></span>
+      <span style="background:var(--gold);"></span>
+      <span style="background:var(--muted); opacity:0.5;"></span>
+    </div>
+  </div>
+
+  <nav class="rotom-nav">
+    <div class="nav-group-label" data-i18n="nav_grp_city">Люмиос-Сити</div>
+    <button class="nav-tab active" data-view="map" onclick="switchView('map')"><span class="nav-ico" data-icon="map"></span><span data-i18n="nav_map">Карта Люмиоса</span></button>
+    <button class="nav-tab" data-view="shops" onclick="switchView('shops')"><span class="nav-ico" data-icon="store"></span><span data-i18n="nav_shops">Магазины</span></button>
+    <button class="nav-tab" data-view="ach" onclick="switchView('ach')"><span class="nav-ico" data-icon="trophy"></span><span data-i18n="nav_ach">Ачивки</span></button>
+
+    <div class="nav-group-label" data-i18n="nav_grp_team">Моя команда</div>
+    <button class="nav-tab" data-view="team" onclick="switchView('team')"><span class="nav-ico" data-icon="users"></span><span data-i18n="nav_team">Мои покемоны</span></button>
+    <button class="nav-tab" data-view="builder" onclick="switchView('builder')"><span class="nav-ico" data-icon="layout-grid"></span><span data-i18n="nav_builder">Шаблоны пачек</span></button>
+    <button class="nav-tab" data-view="evo" onclick="switchView('evo')"><span class="nav-ico" data-icon="refresh-cw"></span><span data-i18n="nav_evo">Эволюции</span><span id="evoReadyBadge" class="nav-badge" style="color:var(--gold);"></span></button>
+    <button class="nav-tab" data-view="megas" onclick="switchView('megas')"><span class="nav-ico" data-icon="mega-dna"></span><span data-i18n="nav_megas">Мега-эволюции</span><span id="megaNeedBadge" class="nav-badge" style="color:var(--purple);"></span></button>
+    <button class="nav-tab" data-view="bag" onclick="switchView('bag')"><span class="nav-ico" data-icon="package"></span><span data-i18n="nav_bag">Инвентарь</span></button>
+
+    <div class="nav-group-label" data-i18n="nav_grp_enc">Энциклопедия</div>
+    <button class="nav-tab" data-view="dex" onclick="switchView('dex')"><span class="nav-ico" data-icon="book-open"></span><span data-i18n="nav_dex">Покедекс Z-A</span></button>
+    <button class="nav-tab" data-view="calc" onclick="switchView('calc')"><span class="nav-ico" data-icon="swords"></span><span data-i18n="nav_calc">Калькулятор</span></button>
+    <button class="nav-tab" data-view="guides" onclick="switchView('guides')"><span class="nav-ico" data-icon="file-text"></span><span data-i18n="nav_guides">Гайды Z-A</span></button>
+  </nav>
+</aside>
+
+<div class="app-shell">
+<header class="hud-topbar">
+  <div class="hud-trainer-pill" id="hudTrainerPill">
+    <svg class="pokeball-dot" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+      <circle cx="12" cy="12" r="9"/>
+      <path d="M3 12h6m6 0h6"/>
+      <circle cx="12" cy="12" r="3"/>
+    </svg>
+    <span data-i18n="hud_syncing">Синхронизация сейва</span>
+  </div>
+
+  <div class="header-right">
+    <button class="chip" id="langToggleBtn" onclick="toggleLang()"><span data-icon="globe"></span><span>RU</span></button>
+    <button class="chip" id="hudSaveBtn" onclick="browseSaveFile()" data-i18n-title="hud_save_title"><span data-icon="folder-open"></span><span data-i18n="hud_save_btn">Сейв</span></button>
+    <button class="spoiler-btn" id="spoilerToggleBtn" onclick="toggleAntiSpoiler()" data-i18n-title="hud_spoiler_title">Антиспойлер: выкл</button>
+    <div class="caught-pill" id="caughtCounter">Поймано: 0 / 232</div>
+  </div>
+</header>
+
+<main>
+  <!-- ==================== VIEW 1: MAP ==================== -->
+  <section id="view-map" class="view active">
+    <aside class="map-sidebar">
+      <div class="sidebar-section">
+        <input id="mapPokeSearch" class="input-box" type="text" data-i18n-placeholder="map_search_ph" placeholder="Поиск покемона в диких зонах" oninput="onMapSearch()" />
+        <div class="filter-chips">
+          <div class="chip active" data-cat="wild" onclick="toggleMapCat(this)"><img src="/static/assets/marker_wild.jpg" alt=""><span data-i18n="map_cat_wild">Дикие зоны (1–20)</span></div>
+          <div class="chip active" data-cat="landmark" onclick="toggleMapCat(this)"><img src="/static/assets/marker_landmark.jpg" alt=""><span data-i18n="map_cat_landmark">Локации</span></div>
+          <div class="chip active" data-cat="mega" onclick="toggleMapCat(this)"><img src="/static/assets/marker_mega.jpg" alt=""><span data-i18n="map_cat_mega">Мега-камни</span></div>
+          <div class="chip active" data-cat="alpha" onclick="toggleMapCat(this)"><span data-icon="flame"></span><span data-i18n="map_cat_alpha">Альфа / Арена</span></div>
+        </div>
+        <div class="sector-bar">
+          <button class="sec-btn active" data-sec="ALL" onclick="setSector('ALL', this)" data-i18n="map_sec_all">Все сектора</button>
+          <button class="sec-btn" data-sec="Rouge" onclick="setSector('Rouge', this)"><span class="sec-dot" style="background:#e5484d;"></span>Rouge</button>
+          <button class="sec-btn" data-sec="Jaune" onclick="setSector('Jaune', this)"><span class="sec-dot" style="background:#d9b44a;"></span>Jaune</button>
+          <button class="sec-btn" data-sec="Vert" onclick="setSector('Vert', this)"><span class="sec-dot" style="background:#4cc38a;"></span>Vert</button>
+          <button class="sec-btn" data-sec="Bleu" onclick="setSector('Bleu', this)"><span class="sec-dot" style="background:#3b82f6;"></span>Bleu</button>
+          <button class="sec-btn" data-sec="Magenta" onclick="setSector('Magenta', this)"><span class="sec-dot" style="background:#db2777;"></span>Magenta</button>
+          <button class="sec-btn" data-sec="Center" onclick="setSector('Center', this)" data-i18n="map_sec_center">Центр</button>
+        </div>
+        <div id="mapSearchStatus" style="font-size:12px; font-weight:500; color:var(--gold); margin-top:8px; padding:8px 12px; border-radius:8px; background:rgba(217,180,74,0.1); border:1px solid rgba(217,180,74,0.28); display:none;"></div>
+        <div class="player-loc-box">
+          <div style="font-size:12px; min-width:0;">
+            <div style="color:var(--text); font-weight:500; display:flex; align-items:center; gap:6px;" id="playerAreaText">Синхронизация сейва</div>
+            <div class="mono" style="color:var(--muted); font-size:11px; margin-top:2px;" id="playerCoordText">-</div>
+          </div>
+          <button class="chip" onclick="centerOnPlayer()" style="height:28px; padding:0 10px; font-size:12px; flex-shrink:0;"><span data-icon="crosshair"></span><span data-i18n="map_center_btn">На меня</span></button>
+        </div>
+      </div>
+      <div class="loc-detail" id="locDetail">
+        <div style="padding:24px 8px; color:var(--text-sec);">
+          <div style="width:48px; height:48px; border-radius:10px; background:var(--panel); border:1px solid var(--border); display:flex; align-items:center; justify-content:center; color:var(--accent); margin-bottom:16px;" data-icon="prism-tower" data-icon-size="24"></div>
+          <div style="font-size:15px; font-weight:500; color:var(--text); margin-bottom:8px;" data-i18n="map_welcome_title">Выберите Wild Zone на карте</div>
+          <div style="font-size:13px; line-height:1.6;" data-i18n-html="map_welcome_desc">Нажмите на любую из 20 Диких зон или городскую локацию, чтобы посмотреть условие открытия, список покемонов и пометки День / Ночь.<br><br>Введите имя покемона в поиск сверху, чтобы подсветить нужные зоны.</div>
+        </div>
+      </div>
+    </aside>
+    <div id="map"></div>
+  </section>
+
+  <!-- ==================== VIEW 1.55: EVOLUTIONS ==================== -->
+  <section id="view-evo" class="view">
+    <div class="view-scroll" style="max-width:1360px;">
+      <div class="view-header">
+        <div>
+          <h2 class="view-title" data-i18n="evo_title">Эволюции моих покемонов</h2>
+          <div class="view-sub" data-i18n="evo_sub">Доступные эволюции из Команды и Покебокса, отсортированные от готовых и низкоуровневых к высоким</div>
+        </div>
+        <button id="evoOnlyNewBtn" class="chip active" onclick="toggleEvoOnlyNew()">Только новые для декса</button>
+      </div>
+      <div id="evoGrid" style="display:grid; grid-template-columns:repeat(auto-fill, minmax(340px, 1fr)); gap:12px;"></div>
+    </div>
+  </section>
+
+  <!-- ==================== VIEW 1.57: MY POKEMON & PARTY ==================== -->
+  <section id="view-team" class="view">
+    <div class="view-scroll">
+      <div class="view-header">
+        <div>
+          <h2 class="view-title" data-i18n="team_title">Мои покемоны и команда</h2>
+          <div id="ntPartySub" class="view-sub mono" data-i18n="hud_syncing">Синхронизация сейва</div>
+        </div>
+      </div>
+
+      <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:8px; margin-bottom:12px;">
+        <div class="section-label" data-i18n="team_party_hdr">Активная команда (до 6)</div>
+        <button id="ntScoreToggleBtn" class="chip active" onclick="ntToggleScore()">Оценка команды: показана</button>
+      </div>
+      <div id="ntScorePanel" class="card" style="display:block; margin-bottom:16px; padding:16px;"></div>
+      <div id="ntPartyGrid" style="display:grid; grid-template-columns:repeat(auto-fill, minmax(320px, 1fr)); gap:16px; margin-bottom:32px;"></div>
+
+      <div style="border-top:1px solid var(--border); padding-top:24px; display:flex; align-items:center; justify-content:space-between; margin-bottom:12px; flex-wrap:wrap; gap:12px;">
+        <div>
+          <div class="section-label" style="color:var(--text);" data-i18n="team_unique_hdr">Уникальные покемоны в команде и боксе</div>
+          <div style="font-size:12px; color:var(--muted); margin-top:4px;" data-i18n="team_unique_sub">Максимальная стадия каждой ветки из сейва. Ветвящиеся эволюции вроде Eevee и Slowpoke показаны отдельно.</div>
+        </div>
+        <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+          <input id="ntSearch" class="input-box" type="text" data-i18n-placeholder="team_search_ph" placeholder="Поиск по имени" oninput="renderTeamView()" style="width:220px;" />
+          <select id="ntTypeFilter" class="input-box" onchange="renderTeamView()" style="width:144px;">
+            <option value="" data-i18n="opt_all_types">Все типы</option>
+          </select>
+          <select id="ntSort" class="input-box" onchange="renderTeamView()" style="width:200px;">
+            <option value="bst_desc" data-i18n="sort_bst">По BST (сильнейшие)</option>
+            <option value="mega_bst" data-i18n="sort_mega_bst">Мега-BST (+100)</option>
+            <option value="iv_desc" data-i18n="sort_iv">По лучшему IV</option>
+            <option value="fav_bst" data-i18n="sort_fav">Сначала любимые</option>
+          </select>
+        </div>
+      </div>
+      <div class="filter-chips" style="margin-top:0; margin-bottom:16px;">
+        <button class="chip" onclick="toggleNtChip('mega', this)" data-i18n="chip_mega">Только с Мегой</button>
+        <button class="chip" onclick="toggleNtChip('fav', this)" data-i18n="chip_fav">Любимые</button>
+        <button class="chip" onclick="toggleNtChip('alpha', this)" data-i18n="chip_alpha">Есть Альфа</button>
+        <button class="chip" onclick="toggleNtChip('shiny', this)" data-i18n="chip_shiny">Есть Шайни</button>
+        <button class="chip" onclick="toggleNtChip('canevo', this)" data-i18n="chip_canevo">Ещё не финал</button>
+      </div>
+      <div id="ntSummary" style="margin-bottom:16px; font-size:13px; color:var(--muted);"></div>
+      <div id="ntGrid" style="display:grid; grid-template-columns:repeat(auto-fill, minmax(360px, 1fr)); gap:16px; align-items:stretch;"></div>
+    </div>
+  </section>
+
+  <!-- ==================== VIEW 1.575: TEAM BUILDER ==================== -->
+  <section id="view-builder" class="view">
+    <div class="view-scroll">
+      <div class="view-header">
+        <div>
+          <h2 class="view-title" data-i18n="builder_title">Шаблоны пачек</h2>
+          <div class="view-sub" data-i18n-html="builder_sub">Сборка команды из 6 ваших покемонов с проверкой синергии типов, слабостей, STAB-покрытия и BST</div>
+        </div>
+        <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+          <button id="tbTierToggleBtn" class="chip" onclick="tbToggleTypeTier()" data-i18n="builder_tier_btn">Шпаргалка типов</button>
+          <button class="chip" onclick="tbLoadFromParty()" data-i18n="builder_from_party">Из текущей команды</button>
+          <button class="chip" onclick="tbClear()" data-i18n="builder_clear">Очистить</button>
+        </div>
+      </div>
+
+      <div id="tbTypeTierPanel" class="card" style="display:none; margin-bottom:16px; padding:16px;">
+        <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:8px; margin-bottom:12px;">
+          <div style="font-size:13px; font-weight:500; color:var(--text); display:flex; align-items:center; flex-wrap:wrap; gap:6px;"><span data-i18n="builder_golden_rule">Базовое ядро пачки:</span> <span class="type-badge t-steel">Steel</span> + <span class="type-badge t-fairy">Fairy</span> + <span class="type-badge t-ground">Ground</span> + <span class="type-badge t-water">Water</span> / <span class="type-badge t-dragon">Dragon</span></div>
+        </div>
+        <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(280px, 1fr)); gap:12px; font-size:12px; line-height:1.55;">
+          <div style="background:var(--bg-deep); border:1px solid var(--border); border-radius:8px; padding:12px;">
+            <div style="font-weight:500; color:var(--accent); margin-bottom:8px;" data-i18n="builder_tier_s">S-Tier: ядро пачки</div>
+            <div style="display:flex; flex-wrap:wrap; gap:4px; margin-bottom:8px;">
+              <span class="type-badge t-steel">Steel</span><span class="type-badge t-fairy">Fairy</span><span class="type-badge t-ground">Ground</span><span class="type-badge t-water">Water</span><span class="type-badge t-ghost">Ghost</span><span class="type-badge t-dragon">Dragon</span>
+            </div>
+            <div style="color:var(--text-sec);" data-i18n="builder_tier_s_desc">Сталь (10 резистов), Фея (иммунитет к Дракону), Земля (×2 по 5 типам), Вода (2 слабости), Призрак и Дракон (стабильный урон).</div>
+          </div>
+          <div style="background:var(--bg-deep); border:1px solid var(--border); border-radius:8px; padding:12px;">
+            <div style="font-weight:500; color:var(--text); margin-bottom:8px;" data-i18n="builder_tier_a">A-Tier: сильные и универсальные</div>
+            <div style="display:flex; flex-wrap:wrap; gap:4px; margin-bottom:8px;">
+              <span class="type-badge t-fire">Fire</span><span class="type-badge t-fighting">Fighting</span><span class="type-badge t-dark">Dark</span><span class="type-badge t-flying">Flying</span><span class="type-badge t-psychic">Psychic</span><span class="type-badge t-poison">Poison</span><span class="type-badge t-electric">Electric</span>
+            </div>
+            <div style="color:var(--text-sec);" data-i18n-html="builder_tier_a_desc">Огонь (6 резистов, пробивает Сталь), Боевой (×2 по 5 типам). Электро часто закрывают через ТМ <code>Thunderbolt</code>.</div>
+          </div>
+          <div style="background:var(--bg-deep); border:1px solid var(--border); border-radius:8px; padding:12px;">
+            <div style="font-weight:500; color:var(--muted); margin-bottom:8px;" data-i18n="builder_tier_bc">B и C-Tier: нишевые</div>
+            <div style="display:flex; flex-wrap:wrap; gap:4px; margin-bottom:8px;">
+              <span class="type-badge t-bug">Bug</span><span class="type-badge t-ice">Ice</span><span class="type-badge t-normal">Normal</span><span class="type-badge t-grass">Grass</span><span class="type-badge t-rock">Rock</span>
+            </div>
+            <div style="color:var(--text-sec);" data-i18n-html="builder_tier_bc_desc">Жук (7 резистов), Лёд (слабая защита, лучше взять ТМ <code>Ice Beam</code> на Водного), Обычный (0 ×2), Трава и Камень (по 5 слабостей).</div>
+          </div>
+        </div>
+      </div>
+
+      <div id="tbPresetsBar" style="display:flex; gap:8px; flex-wrap:wrap; align-items:center; margin-bottom:16px;"></div>
+
+      <div class="card" style="margin-bottom:24px;">
+        <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:8px; margin-bottom:12px;">
+          <div class="section-label" style="color:var(--text);"><span data-i18n="builder_draft_hdr">Собираемая пачка</span> <span id="tbCountBadge" class="mono" style="color:var(--accent); margin-left:6px;">(0 / 6)</span></div>
+          <div id="tbBstSummary" class="mono" style="font-size:12px; color:var(--muted);"></div>
+        </div>
+        <div id="tbSlotsGrid" style="display:grid; grid-template-columns:repeat(auto-fit, minmax(180px, 1fr)); gap:12px; margin-bottom:16px;"></div>
+        <div id="tbAnalysisPanel" style="padding:12px 16px; border-radius:8px; background:var(--bg-deep); border:1px solid var(--border);"></div>
+      </div>
+
+      <div style="display:flex; align-items:center; justify-content:space-between; margin-bottom:12px; flex-wrap:wrap; gap:12px;">
+        <div class="section-label" style="color:var(--text);" data-i18n="builder_pool_hdr">Доступные покемоны (нажмите, чтобы добавить)</div>
+        <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+          <input id="tbSearch" class="input-box" type="text" data-i18n-placeholder="builder_search_ph" placeholder="Поиск по имени" oninput="renderTeamBuilder()" style="width:200px;" />
+          <select id="tbTypeFilter" class="input-box" onchange="renderTeamBuilder()" style="width:144px;">
+            <option value="" data-i18n="opt_all_types">Все типы</option>
+          </select>
+          <select id="tbSort" class="input-box" onchange="renderTeamBuilder()" style="width:196px;">
+            <option value="bst_desc" data-i18n="sort_bst">По BST (сильнейшие)</option>
+            <option value="mega_bst" data-i18n="sort_mega_bst">Мега-BST (+100)</option>
+            <option value="fav_bst" data-i18n="sort_fav">Сначала любимые</option>
+          </select>
+        </div>
+      </div>
+      <div class="filter-chips" style="margin-top:0; margin-bottom:16px;">
+        <button class="chip" onclick="toggleTbChip('gaps', this)" data-i18n="chip_gaps">Закрывает пробелы STAB</button>
+        <button class="chip" onclick="toggleTbChip('mega', this)" data-i18n="chip_mega">Только с Мегой</button>
+        <button class="chip" onclick="toggleTbChip('fav', this)" data-i18n="chip_fav">Любимые</button>
+        <button class="chip" onclick="toggleTbChip('stone', this)" data-i18n="chip_stone">Мега-камень в сумке</button>
+      </div>
+      <div id="tbPoolGrid" style="display:grid; grid-template-columns:repeat(auto-fill, minmax(260px, 1fr)); gap:12px;"></div>
+    </div>
+  </section>
+
+  <!-- ==================== VIEW 1.58: BAG / INVENTORY ==================== -->
+  <section id="view-bag" class="view">
+    <div class="view-scroll" style="max-width:1360px;">
+      <div class="view-header">
+        <div>
+          <h2 class="view-title" data-i18n="bag_title">Инвентарь и камни эволюции</h2>
+          <div class="view-sub" data-i18n-html="bag_sub">Все 8 карманов сумки из сейва <code>main</code> в режиме только чтение: описания предметов, список ТМ и готовые эволюции</div>
+        </div>
+        <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+          <input id="bagSearch" class="input-box" type="text" data-i18n-placeholder="bag_search_ph" placeholder="Поиск по сумке" oninput="renderBagView()" style="width:280px;" />
+        </div>
+      </div>
+      <div class="filter-chips" style="margin-top:0; margin-bottom:16px;">
+        <button class="chip active" id="bagFilterAll" onclick="setBagFilter('all')">Вся сумка</button>
+        <button class="chip" id="bagFilterEvo" onclick="setBagFilter('evo')">Эволюция</button>
+        <button class="chip" id="bagFilterStones" onclick="setBagFilter('all_stones')">Все 16 камней</button>
+        <button class="chip" id="bagFilterMega" onclick="setBagFilter('mega')">Мега-камни</button>
+        <button class="chip" id="bagFilterTms" onclick="setBagFilter('tms')">ТМ</button>
+        <button class="chip" id="bagFilterConsumables" onclick="setBagFilter('consumables')">Расходники</button>
+        <button class="chip" id="bagFilterGear" onclick="setBagFilter('gear')">Боевые и EV</button>
+        <button class="chip" id="bagFilterKey" onclick="setBagFilter('key')">Ключевые</button>
+      </div>
+      <div id="bagSummary" style="margin-bottom:16px; font-size:13px; color:var(--muted);"></div>
+      <div id="bagGrid" style="display:grid; grid-template-columns:repeat(auto-fill, minmax(360px, 1fr)); gap:12px;"></div>
+    </div>
+  </section>
+
+  <!-- ==================== VIEW 1.59: SHOPS ==================== -->
+  <section id="view-shops" class="view">
+    <div class="view-scroll" style="max-width:1360px;">
+      <div class="view-header">
+        <div>
+          <h2 class="view-title" data-i18n="shops_title">Магазины Люмиоса</h2>
+          <div class="view-sub" data-i18n-html="shops_sub">Ассортимент 8 городских магазинов с ценами и пометкой наличия в сумке из сейва</div>
+        </div>
+        <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+          <input id="shopSearch" class="input-box" type="text" data-i18n-placeholder="shops_search_ph" placeholder="Поиск товара" oninput="renderShopsView()" style="width:280px;" />
+        </div>
+      </div>
+      <div id="shopFilterBar" class="filter-chips" style="margin-top:0; margin-bottom:16px;"></div>
+      <div id="shopsContainer" style="display:flex; flex-direction:column; gap:16px;"></div>
+    </div>
+  </section>
+
+  <!-- ==================== VIEW 1.7: ACHIEVEMENTS ==================== -->
+  <section id="view-ach" class="view">
+    <div class="mega-wrap">
+      <div class="card" style="display:flex; align-items:center; gap:20px; flex-wrap:wrap; margin-bottom:16px;">
+        <img src="/static/assets/lumiose_trophy.jpg" onerror="this.src='/static/assets/lumiose_emblem.jpg'" alt="Trophy" style="width:64px; height:64px; border-radius:10px; border:1px solid var(--border-bright); object-fit:cover; flex-shrink:0;">
+        <div style="flex:1; min-width:220px;">
+          <div style="font-size:20px; font-weight:500; color:var(--text); display:flex; align-items:baseline; flex-wrap:wrap; gap:8px;"><span data-i18n="ach_title">Достижения Lumiose-Pad</span> <span id="achScoreBadge" class="mono" style="color:var(--accent); font-size:15px;"></span></div>
+          <div id="achSummary" style="font-size:13px; color:var(--text-sec); margin:4px 0 10px;" data-i18n="ach_sub_default">Автоматический учёт по файлу сейва main</div>
+          <div style="height:6px; background:var(--panel2); border-radius:4px; overflow:hidden; max-width:440px;">
+            <div id="achMainBar" style="height:100%; width:0%; background:var(--accent); transition:width 300ms var(--ease);"></div>
+          </div>
+        </div>
+        <button class="chip" onclick="triggerNativeOverlayTest()"><span data-icon="bell"></span><span data-i18n="ach_test_btn">Тест оверлея</span></button>
+      </div>
+      <div class="ach-grid" id="achGrid"></div>
+    </div>
+  </section>
+
+  <!-- ==================== VIEW 2: POKEDEX ==================== -->
+  <section id="view-dex" class="view">
+    <aside class="dex-left">
+      <div class="sidebar-section">
+        <input id="dexSearch" class="input-box" type="text" data-i18n-placeholder="dex_search_ph" placeholder="Имя или номер покемона" oninput="renderDexList()" />
+        <div style="display:flex; gap:8px; margin-top:8px;">
+          <select id="dexTypeFilter" class="input-box" onchange="renderDexList()">
+            <option value="" data-i18n="opt_all_types">Все типы</option>
+          </select>
+          <select id="dexStatusFilter" class="input-box" onchange="renderDexList()">
+            <option value="all" id="dexAllOpt">Все (232)</option>
+            <option value="fav" data-i18n="dex_fav">Только любимые</option>
+            <option value="caught" data-i18n="dex_caught">Только пойманные</option>
+            <option value="missing" data-i18n="dex_missing">Не пойманные</option>
+            <option value="wild" data-i18n="dex_wild">Есть в Wild Zones</option>
+          </select>
+        </div>
+      </div>
+      <div class="dex-list" id="dexList"></div>
+    </aside>
+    <div class="dex-right" id="dexDetail"></div>
+  </section>
+
+  <!-- ==================== VIEW 3: MEGAS ==================== -->
+  <section id="view-megas" class="view">
+    <div class="mega-wrap">
+      <div class="view-header">
+        <div>
+          <h2 class="view-title" data-i18n="megas_title">Мега-эволюции Pokémon Legends: Z-A</h2>
+          <div class="view-sub" data-i18n="megas_sub">Ваши покемоны с Мега-эволюцией и места получения их камней. Поддерживает Антиспойлер.</div>
+        </div>
+        <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+          <input id="megaSearch" class="input-box" style="width:220px;" data-i18n-placeholder="megas_search_ph" placeholder="Поиск Меги или камня" oninput="renderMegas()" />
+          <select id="megaShopFilter" class="input-box" style="width:240px;" onchange="renderMegas()">
+            <option value="" data-i18n="megas_src_all">Все источники камней</option>
+            <option value="emporium" data-i18n="megas_src_emp">Stone Emporium (₽)</option>
+            <option value="quasartico" data-i18n="megas_src_qua">Quasartico Inc. (Mega Shards)</option>
+            <option value="rogue" data-i18n="megas_src_rogue">Rogue Mega и сюжет</option>
+          </select>
+        </div>
+      </div>
+      <div class="mega-grid" id="megaGrid"></div>
+    </div>
+  </section>
+
+  <!-- ==================== VIEW 4: GUIDES ==================== -->
+  <section id="view-guides" class="view">
+    <div class="guides-wrap">
+      <aside class="guides-nav" id="guidesNav"></aside>
+      <div class="guides-content">
+        <div class="guide-banner">
+          <img src="/static/assets/lumiose_art.jpg" alt="Lumiose City">
+          <div class="guide-banner-text">
+            <div style="font-size:12px; font-weight:500; color:var(--accent);" data-i18n="guides_kicker">Справочник тренера</div>
+            <div style="font-size:22px; font-weight:500; color:var(--text); margin-top:2px;">Pokémon Legends: Z-A, Lumiose City</div>
+          </div>
+        </div>
+        <div id="guidesPanes"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== VIEW 5: TYPE CALC ==================== -->
+  <section id="view-calc" class="view">
+    <div class="calc-wrap">
+      <h2 class="view-title" style="margin-bottom:4px;" data-i18n="calc_title">Калькулятор слабостей и резистов</h2>
+      <p class="view-sub" style="margin-bottom:16px;" data-i18n-html="calc_sub">Выберите 1 или 2 типа вражеского покемона или Rogue Mega, чтобы увидеть множители ×4, ×2, ×0.5 и иммунитеты.</p>
+      <div class="type-picker" id="calcTypePicker"></div>
+      <div id="calcSelectedInfo" style="margin-bottom:16px; font-size:14px; font-weight:500;"></div>
+      <div class="eff-grid" id="calcResults"></div>
+      <div id="calcMyCounters" style="margin-top:20px;"></div>
+
+      <div class="card" style="margin-top:24px;">
+        <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:12px; margin-bottom:8px;">
+          <h3 style="margin:0;" data-i18n="calc_matrix_hdr">Таблица эффективности типов (18 × 18)</h3>
+          <div style="display:flex; gap:12px; font-size:12px; color:var(--muted); flex-wrap:wrap;">
+            <span data-i18n-html="calc_matrix_legend">Строка: <b style="color:var(--text);">Атака</b>, столбец: <b style="color:var(--text);">Защита</b></span>
+            <span style="color:var(--emerald); font-weight:500;" data-i18n="calc_m_2">×2 Супер</span>
+            <span style="color:#f59e0b; font-weight:500;" data-i18n="calc_m_05">½ Резист</span>
+            <span style="color:var(--purple); font-weight:500;" data-i18n="calc_m_0">×0 Иммунитет</span>
+          </div>
+        </div>
+        <div class="tc-wrap" id="typeMatrixWrap"></div>
+      </div>
+    </div>
+  </section>
+
+</main>
+</div>
+
+<div id="presetModal" style="display:none; position:fixed; inset:0; z-index:9998; background:rgba(0,0,0,0.65); align-items:center; justify-content:center;" onclick="if(event.target===this) closePresetModal()">
+  <div class="card" style="width:min(420px, 92vw); padding:20px; border-color:var(--border-bright);">
+    <div id="presetModalTitle" style="font-size:16px; font-weight:500; color:var(--text); margin-bottom:12px;" data-i18n="modal_new_preset">Название шаблона</div>
+    <input id="presetModalInput" class="input-box" type="text" maxlength="40" data-i18n-placeholder="modal_ph" placeholder="Например: Против боссов" style="width:100%; margin-bottom:16px;" onkeydown="if(event.key==='Enter') submitPresetModal(); if(event.key==='Escape') closePresetModal();" />
+    <div style="display:flex; justify-content:flex-end; gap:8px;">
+      <button class="chip" onclick="closePresetModal()" data-i18n="btn_cancel">Отмена</button>
+      <button class="btn-primary" onclick="submitPresetModal()" data-i18n="btn_save">Сохранить</button>
+    </div>
+  </div>
+</div>
+
+<div id="achToast">
+  <div id="achToastIcon" class="ach-icon" style="color:var(--accent);"></div>
+  <div>
+    <div style="font-size:12px; font-weight:500; color:var(--accent);" data-i18n="ach_toast_hdr">Достижение получено</div>
+    <div id="achToastTitle" style="font-size:15px; font-weight:500; color:var(--text); margin-top:2px;"></div>
+    <div id="achToastDesc" style="font-size:12px; color:var(--text-sec); margin-top:2px;"></div>
+  </div>
+</div>
+
+<script src="/static/icons.js?v=7"></script>
+<script src="/static/i18n.js?v=8"></script>
+<script src="/static/app.js?v=8"></script>
+</body>
+</html>

@@ -1,0 +1,782 @@
+[
+  {
+    "name": "Mega Clefable",
+    "types": [
+      "fairy",
+      "flying"
+    ],
+    "tag": "NEW Z-A",
+    "stone": "Clefablite",
+    "id": 36,
+    "stone_loc": "🏛️ Quasartico Inc. — 240 Mega Shards",
+    "stone_loc_en": "🏛️ Quasartico Inc. — 240 Mega Shards"
+  },
+  {
+    "name": "Mega Victreebel",
+    "types": [
+      "grass",
+      "poison"
+    ],
+    "tag": "NEW Z-A",
+    "stone": "Victreebelite",
+    "id": 71,
+    "stone_loc": "⚔️ Награда за сюжетный бой с Rogue Mega (выдаётся автоматически)",
+    "stone_loc_en": "⚔️ Story Rogue Mega battle reward (granted automatically)"
+  },
+  {
+    "id": 121,
+    "name": "Mega Starmie",
+    "tag": "NEW Z-A",
+    "types": [
+      "water",
+      "psychic"
+    ],
+    "stone": "Starminite",
+    "stone_loc": "⚔️ Награда за сюжетный бой с Rogue Mega (выдаётся автоматически)",
+    "stone_loc_en": "⚔️ Story Rogue Mega battle reward (granted automatically)"
+  },
+  {
+    "name": "Mega Dragonite",
+    "types": [
+      "dragon",
+      "flying"
+    ],
+    "tag": "NEW Z-A",
+    "stone": "Dragoninite",
+    "id": 149,
+    "stone_loc": "⚔️ Награда за сюжетный бой с Rogue Mega (выдаётся автоматически)",
+    "stone_loc_en": "⚔️ Story Rogue Mega battle reward (granted automatically)"
+  },
+  {
+    "id": 154,
+    "name": "Mega Meganium",
+    "tag": "NEW Z-A",
+    "types": [
+      "grass",
+      "fairy"
+    ],
+    "stone": "Meganiumite",
+    "stone_loc": "🎁 Сюжет (если стартовик) или 💎 Stone Emporium (постгейм, 100 000 ₽)",
+    "stone_loc_en": "🎁 Story (if starter) or 💎 Stone Emporium (postgame, 100,000 ₽)"
+  },
+  {
+    "id": 160,
+    "name": "Mega Feraligatr",
+    "tag": "NEW Z-A",
+    "types": [
+      "water",
+      "dragon"
+    ],
+    "stone": "Feraligite",
+    "stone_loc": "🎁 Сюжет (если стартовик) или 💎 Stone Emporium (постгейм, 100 000 ₽)",
+    "stone_loc_en": "🎁 Story (if starter) or 💎 Stone Emporium (postgame, 100,000 ₽)"
+  },
+  {
+    "name": "Mega Skarmory",
+    "types": [
+      "steel",
+      "flying"
+    ],
+    "tag": "NEW Z-A",
+    "stone": "Skarmorite",
+    "id": 227,
+    "stone_loc": "🏛️ Quasartico Inc. — 240 Mega Shards",
+    "stone_loc_en": "🏛️ Quasartico Inc. — 240 Mega Shards"
+  },
+  {
+    "id": 478,
+    "name": "Mega Froslass",
+    "tag": "NEW Z-A",
+    "types": [
+      "ice",
+      "ghost"
+    ],
+    "stone": "Froslassite",
+    "stone_loc": "⚔️ Награда за сюжетный бой с Rogue Mega (выдаётся автоматически)",
+    "stone_loc_en": "⚔️ Story Rogue Mega battle reward (granted automatically)"
+  },
+  {
+    "id": 500,
+    "name": "Mega Emboar",
+    "tag": "NEW Z-A",
+    "types": [
+      "fire",
+      "fighting"
+    ],
+    "stone": "Emboarite",
+    "stone_loc": "🎁 Сюжет (если стартовик) или 💎 Stone Emporium (постгейм, 100 000 ₽)",
+    "stone_loc_en": "🎁 Story (if starter) or 💎 Stone Emporium (postgame, 100,000 ₽)"
+  },
+  {
+    "name": "Mega Excadrill",
+    "types": [
+      "ground",
+      "steel"
+    ],
+    "tag": "NEW Z-A",
+    "stone": "Excadrite",
+    "id": 530,
+    "stone_loc": "🏛️ Quasartico Inc. — 360 Mega Shards",
+    "stone_loc_en": "🏛️ Quasartico Inc. — 360 Mega Shards"
+  },
+  {
+    "id": 545,
+    "name": "Mega Scolipede",
+    "tag": "NEW Z-A",
+    "types": [
+      "bug",
+      "poison"
+    ],
+    "stone": "Scolipite",
+    "stone_loc": "🏛️ Quasartico Inc. — 240 Mega Shards",
+    "stone_loc_en": "🏛️ Quasartico Inc. — 240 Mega Shards"
+  },
+  {
+    "id": 560,
+    "name": "Mega Scrafty",
+    "tag": "NEW Z-A",
+    "types": [
+      "dark",
+      "fighting"
+    ],
+    "stone": "Scraftinite",
+    "stone_loc": "🏛️ Quasartico Inc. — 240 Mega Shards",
+    "stone_loc_en": "🏛️ Quasartico Inc. — 240 Mega Shards"
+  },
+  {
+    "name": "Mega Eelektross",
+    "types": [
+      "electric"
+    ],
+    "tag": "NEW Z-A",
+    "stone": "Eelektrossite",
+    "id": 604,
+    "stone_loc": "🏛️ Quasartico Inc. — 240 Mega Shards",
+    "stone_loc_en": "🏛️ Quasartico Inc. — 240 Mega Shards"
+  },
+  {
+    "name": "Mega Chandelure",
+    "types": [
+      "ghost",
+      "fire"
+    ],
+    "tag": "NEW Z-A",
+    "stone": "Chandelurite",
+    "id": 609,
+    "stone_loc": "🏛️ Quasartico Inc. — 360 Mega Shards",
+    "stone_loc_en": "🏛️ Quasartico Inc. — 360 Mega Shards"
+  },
+  {
+    "name": "Mega Chesnaught",
+    "types": [
+      "grass",
+      "fighting"
+    ],
+    "tag": "NEW Z-A",
+    "stone": "Chesnaughtite",
+    "id": 652,
+    "stone_loc": "🏛️ Quasartico Inc. — 360 Mega Shards (или Ranked Battles)",
+    "stone_loc_en": "🏛️ Quasartico Inc. — 360 Mega Shards (or Ranked Battles)"
+  },
+  {
+    "name": "Mega Delphox",
+    "types": [
+      "fire",
+      "psychic"
+    ],
+    "tag": "NEW Z-A",
+    "stone": "Delphoxite",
+    "id": 655,
+    "stone_loc": "🏛️ Quasartico Inc. — 360 Mega Shards (или Ranked Battles)",
+    "stone_loc_en": "🏛️ Quasartico Inc. — 360 Mega Shards (or Ranked Battles)"
+  },
+  {
+    "name": "Mega Greninja",
+    "types": [
+      "water",
+      "dark"
+    ],
+    "tag": "NEW Z-A",
+    "stone": "Greninjite",
+    "id": 658,
+    "stone_loc": "🏛️ Quasartico Inc. — 360 Mega Shards (или Ranked Battles)",
+    "stone_loc_en": "🏛️ Quasartico Inc. — 360 Mega Shards (or Ranked Battles)"
+  },
+  {
+    "id": 668,
+    "name": "Mega Pyroar",
+    "tag": "NEW Z-A",
+    "types": [
+      "fire",
+      "normal"
+    ],
+    "stone": "Pyroarite",
+    "stone_loc": "🏛️ Quasartico Inc. — 240 Mega Shards",
+    "stone_loc_en": "🏛️ Quasartico Inc. — 240 Mega Shards"
+  },
+  {
+    "id": 670,
+    "name": "Mega Floette",
+    "tag": "NEW Z-A",
+    "types": [
+      "fairy"
+    ],
+    "stone": "Floettite",
+    "stone_loc": "⚔️ Особая сюжетная награда (постгейм)",
+    "stone_loc_en": "⚔️ Special story reward (postgame)"
+  },
+  {
+    "name": "Mega Malamar",
+    "types": [
+      "dark",
+      "psychic"
+    ],
+    "tag": "NEW Z-A",
+    "stone": "Malamarite",
+    "id": 687,
+    "stone_loc": "🏛️ Quasartico Inc. — 240 Mega Shards",
+    "stone_loc_en": "🏛️ Quasartico Inc. — 240 Mega Shards"
+  },
+  {
+    "name": "Mega Barbaracle",
+    "types": [
+      "rock",
+      "fighting"
+    ],
+    "tag": "NEW Z-A",
+    "stone": "Barbaracite",
+    "id": 689,
+    "stone_loc": "⚔️ Награда за сюжетный бой с Rogue Mega (выдаётся автоматически)",
+    "stone_loc_en": "⚔️ Story Rogue Mega battle reward (granted automatically)"
+  },
+  {
+    "id": 691,
+    "name": "Mega Dragalge",
+    "tag": "NEW Z-A",
+    "types": [
+      "poison",
+      "dragon"
+    ],
+    "stone": "Dragalgite",
+    "stone_loc": "🏛️ Quasartico Inc. — 240 Mega Shards",
+    "stone_loc_en": "🏛️ Quasartico Inc. — 240 Mega Shards"
+  },
+  {
+    "name": "Mega Hawlucha",
+    "types": [
+      "fighting",
+      "flying"
+    ],
+    "tag": "NEW Z-A",
+    "stone": "Hawluchanite",
+    "id": 701,
+    "stone_loc": "⚔️ Награда за сюжетный бой с Rogue Mega (выдаётся автоматически)",
+    "stone_loc_en": "⚔️ Story Rogue Mega battle reward (granted automatically)"
+  },
+  {
+    "name": "Mega Zygarde",
+    "types": [
+      "dragon",
+      "ground"
+    ],
+    "tag": "NEW Z-A",
+    "stone": "Zygardite",
+    "id": 718,
+    "stone_loc": "⚔️ Главный сюжет (финал / эндгейм)",
+    "stone_loc_en": "⚔️ Main Story (finale / endgame)"
+  },
+  {
+    "name": "Mega Drampa",
+    "types": [
+      "normal",
+      "dragon"
+    ],
+    "tag": "NEW Z-A",
+    "stone": "Drampanite",
+    "id": 780,
+    "stone_loc": "🏛️ Quasartico Inc. — 360 Mega Shards",
+    "stone_loc_en": "🏛️ Quasartico Inc. — 360 Mega Shards"
+  },
+  {
+    "name": "Mega Falinks",
+    "types": [
+      "fighting"
+    ],
+    "tag": "NEW Z-A",
+    "stone": "Falinksite",
+    "id": 870,
+    "stone_loc": "🏛️ Quasartico Inc. — 240 Mega Shards",
+    "stone_loc_en": "🏛️ Quasartico Inc. — 240 Mega Shards"
+  },
+  {
+    "id": 3,
+    "name": "Mega Venusaur",
+    "tag": "CLASSIC",
+    "types": [
+      "grass",
+      "poison"
+    ],
+    "stone": "Venusaurite",
+    "stone_loc": "⚔️ Награда за сюжетный бой с Rogue Mega (выдаётся автоматически)",
+    "stone_loc_en": "⚔️ Story Rogue Mega battle reward (granted automatically)"
+  },
+  {
+    "name": "Mega Charizard X / Y",
+    "types": [
+      "fire",
+      "dragon"
+    ],
+    "tag": "CLASSIC",
+    "stone": "Charizardite X / Y",
+    "id": 6,
+    "stone_loc": "💎 Stone Emporium (Vernal Ave) — 100 000 ₽ за каждый (X и Y)",
+    "stone_loc_en": "💎 Stone Emporium (Vernal Ave) — 100,000 ₽ each (X & Y)"
+  },
+  {
+    "id": 9,
+    "name": "Mega Blastoise",
+    "tag": "CLASSIC",
+    "types": [
+      "water"
+    ],
+    "stone": "Blastoisinite",
+    "stone_loc": "💎 Stone Emporium (Vernal Ave) — 100 000 ₽",
+    "stone_loc_en": "💎 Stone Emporium (Vernal Ave) — 100,000 ₽"
+  },
+  {
+    "id": 15,
+    "name": "Mega Beedrill",
+    "tag": "CLASSIC",
+    "types": [
+      "bug",
+      "poison"
+    ],
+    "stone": "Beedrillite",
+    "stone_loc": "⚔️ Награда за сюжетный бой с Rogue Mega (выдаётся автоматически)",
+    "stone_loc_en": "⚔️ Story Rogue Mega battle reward (granted automatically)"
+  },
+  {
+    "id": 18,
+    "name": "Mega Pidgeot",
+    "tag": "CLASSIC",
+    "types": [
+      "normal",
+      "flying"
+    ],
+    "stone": "Pidgeotite",
+    "stone_loc": "🏛️ Quasartico Inc. — 180 Mega Shards",
+    "stone_loc_en": "🏛️ Quasartico Inc. — 180 Mega Shards"
+  },
+  {
+    "id": 65,
+    "name": "Mega Alakazam",
+    "tag": "CLASSIC",
+    "types": [
+      "psychic"
+    ],
+    "stone": "Alakazite",
+    "stone_loc": "🏛️ Quasartico Inc. — 360 Mega Shards",
+    "stone_loc_en": "🏛️ Quasartico Inc. — 360 Mega Shards"
+  },
+  {
+    "id": 80,
+    "name": "Mega Slowbro",
+    "tag": "CLASSIC",
+    "types": [
+      "water",
+      "psychic"
+    ],
+    "stone": "Slowbronite",
+    "stone_loc": "⚔️ Награда за сюжетный бой с Rogue Mega (выдаётся автоматически)",
+    "stone_loc_en": "⚔️ Story Rogue Mega battle reward (granted automatically)"
+  },
+  {
+    "name": "Mega Gengar",
+    "types": [
+      "ghost",
+      "poison"
+    ],
+    "tag": "CLASSIC",
+    "stone": "Gengarite",
+    "id": 94,
+    "stone_loc": "💎 Stone Emporium (Vernal Ave) — 50 000 ₽",
+    "stone_loc_en": "💎 Stone Emporium (Vernal Ave) — 50,000 ₽"
+  },
+  {
+    "id": 115,
+    "name": "Mega Kangaskhan",
+    "tag": "CLASSIC",
+    "types": [
+      "normal"
+    ],
+    "stone": "Kangaskhanite",
+    "stone_loc": "💎 Stone Emporium (Vernal Ave) — 70 000 ₽",
+    "stone_loc_en": "💎 Stone Emporium (Vernal Ave) — 70,000 ₽"
+  },
+  {
+    "id": 127,
+    "name": "Mega Pinsir",
+    "tag": "CLASSIC",
+    "types": [
+      "bug",
+      "flying"
+    ],
+    "stone": "Pinsirite",
+    "stone_loc": "🏛️ Quasartico Inc. — 240 Mega Shards",
+    "stone_loc_en": "🏛️ Quasartico Inc. — 240 Mega Shards"
+  },
+  {
+    "name": "Mega Gyarados",
+    "types": [
+      "water",
+      "dark"
+    ],
+    "tag": "CLASSIC",
+    "stone": "Gyaradosite",
+    "id": 130,
+    "stone_loc": "🏛️ Quasartico Inc. — 240 Mega Shards",
+    "stone_loc_en": "🏛️ Quasartico Inc. — 240 Mega Shards"
+  },
+  {
+    "id": 142,
+    "name": "Mega Aerodactyl",
+    "tag": "CLASSIC",
+    "types": [
+      "rock",
+      "flying"
+    ],
+    "stone": "Aerodactylite",
+    "stone_loc": "🏛️ Quasartico Inc. — 240 Mega Shards",
+    "stone_loc_en": "🏛️ Quasartico Inc. — 240 Mega Shards"
+  },
+  {
+    "id": 150,
+    "name": "Mega Mewtwo X / Y",
+    "tag": "CLASSIC",
+    "types": [
+      "psychic"
+    ],
+    "stone": "Mewtwonite X / Y",
+    "stone_loc": "🎁 Ивент / Mystery Gift",
+    "stone_loc_en": "🎁 Event / Mystery Gift"
+  },
+  {
+    "id": 181,
+    "name": "Mega Ampharos",
+    "tag": "CLASSIC",
+    "types": [
+      "electric",
+      "dragon"
+    ],
+    "stone": "Ampharosite",
+    "stone_loc": "⚔️ Награда за сюжетный бой с Rogue Mega (выдаётся автоматически)",
+    "stone_loc_en": "⚔️ Story Rogue Mega battle reward (granted automatically)"
+  },
+  {
+    "id": 208,
+    "name": "Mega Steelix",
+    "tag": "CLASSIC",
+    "types": [
+      "steel",
+      "ground"
+    ],
+    "stone": "Steelixite",
+    "stone_loc": "💎 Stone Emporium (Vernal Ave) — 70 000 ₽",
+    "stone_loc_en": "💎 Stone Emporium (Vernal Ave) — 70,000 ₽"
+  },
+  {
+    "id": 212,
+    "name": "Mega Scizor",
+    "tag": "CLASSIC",
+    "types": [
+      "bug",
+      "steel"
+    ],
+    "stone": "Scizorite",
+    "stone_loc": "💎 Stone Emporium (Vernal Ave) — 50 000 ₽",
+    "stone_loc_en": "💎 Stone Emporium (Vernal Ave) — 50,000 ₽"
+  },
+  {
+    "id": 214,
+    "name": "Mega Heracross",
+    "tag": "CLASSIC",
+    "types": [
+      "bug",
+      "fighting"
+    ],
+    "stone": "Heracronite",
+    "stone_loc": "🏛️ Quasartico Inc. — 240 Mega Shards",
+    "stone_loc_en": "🏛️ Quasartico Inc. — 240 Mega Shards"
+  },
+  {
+    "id": 229,
+    "name": "Mega Houndoom",
+    "tag": "CLASSIC",
+    "types": [
+      "dark",
+      "fire"
+    ],
+    "stone": "Houndoominite",
+    "stone_loc": "🏛️ Quasartico Inc. — 180 Mega Shards",
+    "stone_loc_en": "🏛️ Quasartico Inc. — 180 Mega Shards"
+  },
+  {
+    "name": "Mega Tyranitar",
+    "types": [
+      "rock",
+      "dark"
+    ],
+    "tag": "CLASSIC",
+    "stone": "Tyranitarite",
+    "id": 248,
+    "stone_loc": "⚔️ Награда за сюжетный бой с Rogue Mega (выдаётся автоматически)",
+    "stone_loc_en": "⚔️ Story Rogue Mega battle reward (granted automatically)"
+  },
+  {
+    "name": "Mega Gardevoir",
+    "types": [
+      "psychic",
+      "fairy"
+    ],
+    "tag": "CLASSIC",
+    "stone": "Gardevoirite",
+    "id": 282,
+    "stone_loc": "🏛️ Quasartico Inc. — 240 Mega Shards",
+    "stone_loc_en": "🏛️ Quasartico Inc. — 240 Mega Shards"
+  },
+  {
+    "id": 302,
+    "name": "Mega Sableye",
+    "tag": "CLASSIC",
+    "types": [
+      "dark",
+      "ghost"
+    ],
+    "stone": "Sablenite",
+    "stone_loc": "🏛️ Quasartico Inc. — 180 Mega Shards",
+    "stone_loc_en": "🏛️ Quasartico Inc. — 180 Mega Shards"
+  },
+  {
+    "id": 303,
+    "name": "Mega Mawile",
+    "tag": "CLASSIC",
+    "types": [
+      "steel",
+      "fairy"
+    ],
+    "stone": "Mawilite",
+    "stone_loc": "⚔️ Награда за сюжетный бой с Rogue Mega (выдаётся автоматически)",
+    "stone_loc_en": "⚔️ Story Rogue Mega battle reward (granted automatically)"
+  },
+  {
+    "id": 306,
+    "name": "Mega Aggron",
+    "tag": "CLASSIC",
+    "types": [
+      "steel"
+    ],
+    "stone": "Aggronite",
+    "stone_loc": "🏛️ Quasartico Inc. — 360 Mega Shards",
+    "stone_loc_en": "🏛️ Quasartico Inc. — 360 Mega Shards"
+  },
+  {
+    "id": 308,
+    "name": "Mega Medicham",
+    "tag": "CLASSIC",
+    "types": [
+      "fighting",
+      "psychic"
+    ],
+    "stone": "Medichamite",
+    "stone_loc": "💎 Stone Emporium (Vernal Ave) — 50 000 ₽",
+    "stone_loc_en": "💎 Stone Emporium (Vernal Ave) — 50,000 ₽"
+  },
+  {
+    "id": 310,
+    "name": "Mega Manectric",
+    "tag": "CLASSIC",
+    "types": [
+      "electric"
+    ],
+    "stone": "Manectite",
+    "stone_loc": "🏛️ Quasartico Inc. — 180 Mega Shards",
+    "stone_loc_en": "🏛️ Quasartico Inc. — 180 Mega Shards"
+  },
+  {
+    "id": 319,
+    "name": "Mega Sharpedo",
+    "tag": "CLASSIC",
+    "types": [
+      "water",
+      "dark"
+    ],
+    "stone": "Sharpedonite",
+    "stone_loc": "🏛️ Quasartico Inc. — 180 Mega Shards",
+    "stone_loc_en": "🏛️ Quasartico Inc. — 180 Mega Shards"
+  },
+  {
+    "id": 323,
+    "name": "Mega Camerupt",
+    "tag": "CLASSIC",
+    "types": [
+      "fire",
+      "ground"
+    ],
+    "stone": "Cameruptite",
+    "stone_loc": "⚔️ Награда за сюжетный бой с Rogue Mega (выдаётся автоматически)",
+    "stone_loc_en": "⚔️ Story Rogue Mega battle reward (granted automatically)"
+  },
+  {
+    "id": 334,
+    "name": "Mega Altaria",
+    "tag": "CLASSIC",
+    "types": [
+      "dragon",
+      "fairy"
+    ],
+    "stone": "Altarianite",
+    "stone_loc": "⚔️ Награда за сюжетный бой с Rogue Mega (выдаётся автоматически)",
+    "stone_loc_en": "⚔️ Story Rogue Mega battle reward (granted automatically)"
+  },
+  {
+    "id": 354,
+    "name": "Mega Banette",
+    "tag": "CLASSIC",
+    "types": [
+      "ghost"
+    ],
+    "stone": "Banettite",
+    "stone_loc": "⚔️ Награда за сюжетный бой с Rogue Mega (выдаётся автоматически)",
+    "stone_loc_en": "⚔️ Story Rogue Mega battle reward (granted automatically)"
+  },
+  {
+    "id": 359,
+    "name": "Mega Absol",
+    "tag": "CLASSIC",
+    "types": [
+      "dark"
+    ],
+    "stone": "Absolite",
+    "stone_loc": "⚔️ Награда за сюжетный бой с Rogue Mega (выдаётся автоматически)",
+    "stone_loc_en": "⚔️ Story Rogue Mega battle reward (granted automatically)"
+  },
+  {
+    "id": 362,
+    "name": "Mega Glalie",
+    "tag": "CLASSIC",
+    "types": [
+      "ice"
+    ],
+    "stone": "Glalitite",
+    "stone_loc": "🏛️ Quasartico Inc. — 240 Mega Shards",
+    "stone_loc_en": "🏛️ Quasartico Inc. — 240 Mega Shards"
+  },
+  {
+    "name": "Mega Salamence",
+    "types": [
+      "dragon",
+      "flying"
+    ],
+    "tag": "CLASSIC",
+    "stone": "Salamencite",
+    "id": 373,
+    "stone_loc": "🏛️ Quasartico Inc. — 360 Mega Shards",
+    "stone_loc_en": "🏛️ Quasartico Inc. — 360 Mega Shards"
+  },
+  {
+    "id": 376,
+    "name": "Mega Metagross",
+    "tag": "CLASSIC",
+    "types": [
+      "steel",
+      "psychic"
+    ],
+    "stone": "Metagrossite",
+    "stone_loc": "🏛️ Quasartico Inc. — 360 Mega Shards",
+    "stone_loc_en": "🏛️ Quasartico Inc. — 360 Mega Shards"
+  },
+  {
+    "id": 428,
+    "name": "Mega Lopunny",
+    "tag": "CLASSIC",
+    "types": [
+      "normal",
+      "fighting"
+    ],
+    "stone": "Lopunnite",
+    "stone_loc": "🏛️ Quasartico Inc. — 180 Mega Shards",
+    "stone_loc_en": "🏛️ Quasartico Inc. — 180 Mega Shards"
+  },
+  {
+    "name": "Mega Garchomp",
+    "types": [
+      "dragon",
+      "ground"
+    ],
+    "tag": "CLASSIC",
+    "stone": "Garchompite",
+    "id": 445,
+    "stone_loc": "💎 Stone Emporium (Vernal Ave) — 70 000 ₽",
+    "stone_loc_en": "💎 Stone Emporium (Vernal Ave) — 70,000 ₽"
+  },
+  {
+    "name": "Mega Lucario",
+    "types": [
+      "fighting",
+      "steel"
+    ],
+    "tag": "CLASSIC",
+    "stone": "Lucarionite",
+    "id": 448,
+    "stone_loc": "🏛️ Quasartico Inc. — 240 Mega Shards",
+    "stone_loc_en": "🏛️ Quasartico Inc. — 240 Mega Shards"
+  },
+  {
+    "id": 460,
+    "name": "Mega Abomasnow",
+    "tag": "CLASSIC",
+    "types": [
+      "grass",
+      "ice"
+    ],
+    "stone": "Abomasite",
+    "stone_loc": "💎 Stone Emporium (Vernal Ave) — 50 000 ₽",
+    "stone_loc_en": "💎 Stone Emporium (Vernal Ave) — 50,000 ₽"
+  },
+  {
+    "id": 475,
+    "name": "Mega Gallade",
+    "tag": "CLASSIC",
+    "types": [
+      "psychic",
+      "fighting"
+    ],
+    "stone": "Galladite",
+    "stone_loc": "🏛️ Quasartico Inc. — 240 Mega Shards",
+    "stone_loc_en": "🏛️ Quasartico Inc. — 240 Mega Shards"
+  },
+  {
+    "id": 531,
+    "name": "Mega Audino",
+    "tag": "CLASSIC",
+    "types": [
+      "normal",
+      "fairy"
+    ],
+    "stone": "Audinite",
+    "stone_loc": "🏛️ Quasartico Inc. — 180 Mega Shards",
+    "stone_loc_en": "🏛️ Quasartico Inc. — 180 Mega Shards"
+  },
+  {
+    "id": 719,
+    "name": "Mega Diancie",
+    "tag": "CLASSIC",
+    "types": [
+      "rock",
+      "fairy"
+    ],
+    "stone": "Diancite",
+    "stone_loc": "🎁 Ивент / Mystery Gift",
+    "stone_loc_en": "🎁 Event / Mystery Gift"
+  }
+]

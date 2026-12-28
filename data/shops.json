@@ -1,0 +1,1680 @@
+{
+  "shops": [
+    {
+      "id": "stone-emporium",
+      "zone_id": "stone-emporium",
+      "icon": "💎",
+      "name": "Лавка Камней (Stone Emporium)",
+      "location": "Vernal Avenue • Сектор Vert",
+      "unlock": "Миссия 5 (часть Мега-камней — по сюжету/постгейму)",
+      "currency": "₽ (Деньги)",
+      "desc": "Главный магазин камней в Люмиосе: ВСЕ 10 обычных камней эволюции по 3 000 ₽, 3 окаменелости (Tyrunt, Amaura, Aerodactyl) и Мега-камни за деньги!",
+      "items": [
+        {
+          "id": 82,
+          "ru": "Огненный Камень",
+          "en": "Fire Stone",
+          "cat": "evo",
+          "price": "3 000 ₽",
+          "why": "Камень эволюции (использовать из сумки). Эволюционирует Eevee → Flareon, Pansear → Simisear.",
+          "why_en": "Evolution Stone (use from Bag). Evolves Eevee → Flareon, Pansear → Simisear."
+        },
+        {
+          "id": 83,
+          "ru": "Громовой Камень",
+          "en": "Thunder Stone",
+          "cat": "evo",
+          "price": "3 000 ₽",
+          "why": "Камень эволюции (использовать из сумки). Эволюционирует Pikachu → Raichu, Eevee → Jolteon, Eelektrik → Eelektross.",
+          "why_en": "Evolution Stone (use from Bag). Evolves Pikachu → Raichu, Eevee → Jolteon, Eelektrik → Eelektross."
+        },
+        {
+          "id": 84,
+          "ru": "Водный Камень",
+          "en": "Water Stone",
+          "cat": "evo",
+          "price": "3 000 ₽",
+          "why": "Камень эволюции (использовать из сумки). Эволюционирует Staryu → Starmie, Eevee → Vaporeon, Panpour → Simipour.",
+          "why_en": "Evolution Stone (use from Bag). Evolves Staryu → Starmie, Eevee → Vaporeon, Panpour → Simipour."
+        },
+        {
+          "id": 85,
+          "ru": "Листовой Камень",
+          "en": "Leaf Stone",
+          "cat": "evo",
+          "price": "3 000 ₽",
+          "why": "Камень эволюции (использовать из сумки). Эволюционирует Weepinbell → Victreebel, Eevee → Leafeon, Pansage → Simisage.",
+          "why_en": "Evolution Stone (use from Bag). Evolves Weepinbell → Victreebel, Eevee → Leafeon, Pansage → Simisage."
+        },
+        {
+          "id": 80,
+          "ru": "Солнечный Камень",
+          "en": "Sun Stone",
+          "cat": "evo",
+          "price": "3 000 ₽",
+          "why": "Камень эволюции (использовать из сумки). Эволюционирует Helioptile → Heliolisk.",
+          "why_en": "Evolution Stone (use from Bag). Evolves Helioptile → Heliolisk."
+        },
+        {
+          "id": 81,
+          "ru": "Лунный Камень",
+          "en": "Moon Stone",
+          "cat": "evo",
+          "price": "3 000 ₽",
+          "why": "Камень эволюции (использовать из сумки). Эволюционирует Clefairy → Clefable.",
+          "why_en": "Evolution Stone (use from Bag). Evolves Clefairy → Clefable."
+        },
+        {
+          "id": 107,
+          "ru": "Сияющий Камень",
+          "en": "Shiny Stone",
+          "cat": "evo",
+          "price": "3 000 ₽",
+          "why": "Камень эволюции (использовать из сумки). Эволюционирует Roselia → Roserade, Floette → Florges.",
+          "why_en": "Evolution Stone (use from Bag). Evolves Roselia → Roserade, Floette → Florges."
+        },
+        {
+          "id": 108,
+          "ru": "Сумрачный Камень",
+          "en": "Dusk Stone",
+          "cat": "evo",
+          "price": "3 000 ₽",
+          "why": "Камень эволюции (использовать из сумки). Эволюционирует Lampent → Chandelure, Doublade → Aegislash.",
+          "why_en": "Evolution Stone (use from Bag). Evolves Lampent → Chandelure, Doublade → Aegislash."
+        },
+        {
+          "id": 109,
+          "ru": "Рассветный Камень",
+          "en": "Dawn Stone",
+          "cat": "evo",
+          "price": "3 000 ₽",
+          "why": "Камень эволюции (использовать из сумки). Эволюционирует самца Kirlia → Gallade и самку Snorunt → Froslass.",
+          "why_en": "Evolution Stone (use from Bag). Evolves male Kirlia → Gallade and female Snorunt → Froslass."
+        },
+        {
+          "id": 849,
+          "ru": "Ледяной Камень",
+          "en": "Ice Stone",
+          "cat": "evo",
+          "price": "3 000 ₽",
+          "why": "Камень эволюции (использовать из сумки). Эволюционирует Eevee → Glaceon.",
+          "why_en": "Evolution Stone (use from Bag). Evolves Eevee → Glaceon."
+        },
+        {
+          "id": 710,
+          "ru": "Челюстная Окаменелость",
+          "en": "Jaw Fossil",
+          "cat": "fossil",
+          "price": "20 000 ₽",
+          "why": "Окаменелость → отнеси в Pokémon Research Lab, воскресит Tyrunt (Rock/Dragon)!",
+          "why_en": "Fossil → bring to Pokémon Research Lab to restore Tyrunt (Rock/Dragon)!"
+        },
+        {
+          "id": 711,
+          "ru": "Парусная Окаменелость",
+          "en": "Sail Fossil",
+          "cat": "fossil",
+          "price": "20 000 ₽",
+          "why": "Окаменелость → отнеси в Pokémon Research Lab, воскресит Amaura (Rock/Ice)!",
+          "why_en": "Fossil → bring to Pokémon Research Lab to restore Amaura (Rock/Ice)!"
+        },
+        {
+          "id": 103,
+          "ru": "Старый Янтарь",
+          "en": "Old Amber",
+          "cat": "fossil",
+          "price": "30 000 ₽",
+          "why": "Окаменелость → отнеси в Pokémon Research Lab, воскресит Aerodactyl (Rock/Flying, есть Мега)!",
+          "why_en": "Fossil → bring to Pokémon Research Lab to restore Aerodactyl (Rock/Flying, Mega-eligible)!"
+        },
+        {
+          "id": 656,
+          "ru": "Генгарит",
+          "en": "Gengarite",
+          "cat": "mega",
+          "price": "50 000 ₽",
+          "why": "Мега-камень — дай в руки нужному покемону для Мега-эволюции в бою!",
+          "why_en": "Mega Stone — give to the matching Pokémon to Mega Evolve in battle!"
+        },
+        {
+          "id": 665,
+          "ru": "Медичамит",
+          "en": "Medichamite",
+          "cat": "mega",
+          "price": "50 000 ₽",
+          "why": "Мега-камень — дай в руки нужному покемону для Мега-эволюции в бою!",
+          "why_en": "Mega Stone — give to the matching Pokémon to Mega Evolve in battle!"
+        },
+        {
+          "id": 674,
+          "ru": "Абомасит",
+          "en": "Abomasite",
+          "cat": "mega",
+          "price": "50 000 ₽",
+          "why": "Мега-камень — дай в руки нужному покемону для Мега-эволюции в бою!",
+          "why_en": "Mega Stone — give to the matching Pokémon to Mega Evolve in battle!"
+        },
+        {
+          "id": 670,
+          "ru": "Сизорит",
+          "en": "Scizorite",
+          "cat": "mega",
+          "price": "50 000 ₽",
+          "why": "Мега-камень — дай в руки нужному покемону для Мега-эволюции в бою!",
+          "why_en": "Mega Stone — give to the matching Pokémon to Mega Evolve in battle!"
+        },
+        {
+          "id": 683,
+          "ru": "Гарчомпит",
+          "en": "Garchompite",
+          "cat": "mega",
+          "price": "70 000 ₽",
+          "why": "Мега-камень — дай в руки нужному покемону для Мега-эволюции в бою!",
+          "why_en": "Mega Stone — give to the matching Pokémon to Mega Evolve in battle!"
+        },
+        {
+          "id": 761,
+          "ru": "Стиликсит",
+          "en": "Steelixite",
+          "cat": "mega",
+          "price": "70 000 ₽",
+          "why": "Мега-камень — дай в руки нужному покемону для Мега-эволюции в бою!",
+          "why_en": "Mega Stone — give to the matching Pokémon to Mega Evolve in battle!"
+        },
+        {
+          "id": 675,
+          "ru": "Кангасканит",
+          "en": "Kangaskhanite",
+          "cat": "mega",
+          "price": "70 000 ₽",
+          "why": "Мега-камень — дай в руки нужному покемону для Мега-эволюции в бою!",
+          "why_en": "Mega Stone — give to the matching Pokémon to Mega Evolve in battle!"
+        },
+        {
+          "id": 660,
+          "ru": "Чаризардит X",
+          "en": "Charizardite X",
+          "cat": "mega",
+          "price": "100 000 ₽",
+          "why": "Мега-камень — дай в руки нужному покемону для Мега-эволюции в бою!",
+          "why_en": "Mega Stone — give to the matching Pokémon to Mega Evolve in battle!"
+        },
+        {
+          "id": 678,
+          "ru": "Чаризардит Y",
+          "en": "Charizardite Y",
+          "cat": "mega",
+          "price": "100 000 ₽",
+          "why": "Мега-камень — дай в руки нужному покемону для Мега-эволюции в бою!",
+          "why_en": "Mega Stone — give to the matching Pokémon to Mega Evolve in battle!"
+        },
+        {
+          "id": 661,
+          "ru": "Бластойзнит",
+          "en": "Blastoisinite",
+          "cat": "mega",
+          "price": "100 000 ₽",
+          "why": "Мега-камень — дай в руки нужному покемону для Мега-эволюции в бою!",
+          "why_en": "Mega Stone — give to the matching Pokémon to Mega Evolve in battle!"
+        },
+        {
+          "id": 2563,
+          "ru": "Меганиумит",
+          "en": "Meganiumite",
+          "cat": "mega",
+          "price": "100 000 ₽",
+          "why": "Мега-камень — дай в руки нужному покемону для Мега-эволюции в бою!",
+          "why_en": "Mega Stone — give to the matching Pokémon to Mega Evolve in battle!"
+        },
+        {
+          "id": 2569,
+          "ru": "Эмбоарит",
+          "en": "Emboarite",
+          "cat": "mega",
+          "price": "100 000 ₽",
+          "why": "Мега-камень — дай в руки нужному покемону для Мега-эволюции в бою!",
+          "why_en": "Mega Stone — give to the matching Pokémon to Mega Evolve in battle!"
+        },
+        {
+          "id": 2564,
+          "ru": "Фералигит",
+          "en": "Feraligite",
+          "cat": "mega",
+          "price": "100 000 ₽",
+          "why": "Мега-камень — дай в руки нужному покемону для Мега-эволюции в бою!",
+          "why_en": "Mega Stone — give to the matching Pokémon to Mega Evolve in battle!"
+        }
+      ],
+      "name_en": "Stone Emporium",
+      "location_en": "Vernal Avenue • Vert Sector",
+      "unlock_en": "Mission 5 (some Mega Stones unlock via story/postgame)",
+      "currency_en": "₽ (Pokédollars)",
+      "desc_en": "Lumiose's premier stone shop: ALL 10 standard Evolution Stones for 3,000 ₽, 3 Fossils (Tyrunt, Amaura, Aerodactyl), and Mega Stones for Pokédollars!"
+    },
+    {
+      "id": "quasartico",
+      "zone_id": "quasartico",
+      "icon": "🏢",
+      "name": "Корпорация Quasartico (Обмен Мега-осколков)",
+      "location": "Сектор Magenta (северо-запад от башни)",
+      "unlock": "Миссия 4 (новые волны камней открываются по сюжету)",
+      "currency": "Мега-осколки",
+      "desc": "Обмен Мега-осколков на Мега-камни и конфеты опыта S/M/L.",
+      "items": [
+        {
+          "id": 1125,
+          "ru": "Конфета Опыта S",
+          "en": "Exp. Candy S",
+          "cat": "exp",
+          "price": "8 Мега-осколков",
+          "why": "+800 XP (малая конфета).",
+          "price_en": "8 Mega Shards",
+          "why_en": "+800 XP (small candy)."
+        },
+        {
+          "id": 1126,
+          "ru": "Конфета Опыта M",
+          "en": "Exp. Candy M",
+          "cat": "exp",
+          "price": "30 Мега-осколков",
+          "why": "+3 000 XP (средняя конфета).",
+          "price_en": "30 Mega Shards",
+          "why_en": "+3,000 XP (medium candy)."
+        },
+        {
+          "id": 1127,
+          "ru": "Конфета Опыта L",
+          "en": "Exp. Candy L",
+          "cat": "exp",
+          "price": "100 Мега-осколков",
+          "why": "+10 000 XP (большая конфета) — быстро качать покемонов под эволюцию!",
+          "price_en": "100 Mega Shards",
+          "why_en": "+10,000 XP (large candy) — great for quick leveling to evolution!"
+        },
+        {
+          "id": 294,
+          "ru": "Сила Груз",
+          "en": "Power Weight",
+          "cat": "ev",
+          "price": "180 Мега-осколков",
+          "why": "В руки (EV-тренировка): даёт бонусные +8 HP EV за каждый бой.",
+          "price_en": "180 Mega Shards",
+          "why_en": "Held (EV training): grants +8 bonus HP EV per battle."
+        },
+        {
+          "id": 289,
+          "ru": "Сила Браслет",
+          "en": "Power Bracer",
+          "cat": "ev",
+          "price": "180 Мега-осколков",
+          "why": "В руки (EV-тренировка): даёт бонусные +8 ATK EV за каждый бой.",
+          "price_en": "180 Mega Shards",
+          "why_en": "Held (EV training): grants +8 bonus ATK EV per battle."
+        },
+        {
+          "id": 290,
+          "ru": "Сила Пояс",
+          "en": "Power Belt",
+          "cat": "ev",
+          "price": "180 Мега-осколков",
+          "why": "В руки (EV-тренировка): даёт бонусные +8 DEF EV за каждый бой.",
+          "price_en": "180 Mega Shards",
+          "why_en": "Held (EV training): grants +8 bonus DEF EV per battle."
+        },
+        {
+          "id": 291,
+          "ru": "Сила Линза",
+          "en": "Power Lens",
+          "cat": "ev",
+          "price": "180 Мега-осколков",
+          "why": "В руки (EV-тренировка): даёт бонусные +8 SPA EV за каждый бой.",
+          "price_en": "180 Mega Shards",
+          "why_en": "Held (EV training): grants +8 bonus SPA EV per battle."
+        },
+        {
+          "id": 292,
+          "ru": "Сила Лента",
+          "en": "Power Band",
+          "cat": "ev",
+          "price": "180 Мега-осколков",
+          "why": "В руки (EV-тренировка): даёт бонусные +8 SPD EV за каждый бой.",
+          "price_en": "180 Mega Shards",
+          "why_en": "Held (EV training): grants +8 bonus SPD EV per battle."
+        },
+        {
+          "id": 293,
+          "ru": "Сила Наколенник",
+          "en": "Power Anklet",
+          "cat": "ev",
+          "price": "180 Мега-осколков",
+          "why": "В руки (EV-тренировка): даёт бонусные +8 SPE EV за каждый бой.",
+          "price_en": "180 Mega Shards",
+          "why_en": "Held (EV training): grants +8 bonus SPE EV per battle."
+        },
+        {
+          "id": 762,
+          "ru": "Пиджеотит",
+          "en": "Pidgeotite",
+          "cat": "mega",
+          "price": "180 Мега-осколков",
+          "why": "Мега-камень — дай в руки нужному покемону для Мега-эволюции в бою!",
+          "price_en": "180 Mega Shards",
+          "why_en": "Mega Stone — give to the matching Pokémon to Mega Evolve in battle!"
+        },
+        {
+          "id": 682,
+          "ru": "Манектит",
+          "en": "Manectite",
+          "cat": "mega",
+          "price": "180 Мега-осколков",
+          "why": "Мега-камень — дай в руки нужному покемону для Мега-эволюции в бою!",
+          "price_en": "180 Mega Shards",
+          "why_en": "Mega Stone — give to the matching Pokémon to Mega Evolve in battle!"
+        },
+        {
+          "id": 666,
+          "ru": "Хаундумит",
+          "en": "Houndoominite",
+          "cat": "mega",
+          "price": "180 Мега-осколков",
+          "why": "Мега-камень — дай в руки нужному покемону для Мега-эволюции в бою!",
+          "price_en": "180 Mega Shards",
+          "why_en": "Mega Stone — give to the matching Pokémon to Mega Evolve in battle!"
+        },
+        {
+          "id": 757,
+          "ru": "Аудинит",
+          "en": "Audinite",
+          "cat": "mega",
+          "price": "180 Мега-осколков",
+          "why": "Мега-камень — дай в руки нужному покемону для Мега-эволюции в бою!",
+          "price_en": "180 Mega Shards",
+          "why_en": "Mega Stone — give to the matching Pokémon to Mega Evolve in battle!"
+        },
+        {
+          "id": 768,
+          "ru": "Лопуннит",
+          "en": "Lopunnite",
+          "cat": "mega",
+          "price": "180 Мега-осколков",
+          "why": "Мега-камень — дай в руки нужному покемону для Мега-эволюции в бою!",
+          "price_en": "180 Mega Shards",
+          "why_en": "Mega Stone — give to the matching Pokémon to Mega Evolve in battle!"
+        },
+        {
+          "id": 754,
+          "ru": "Сейблайт",
+          "en": "Sablenite",
+          "cat": "mega",
+          "price": "180 Мега-осколков",
+          "why": "Мега-камень — дай в руки нужному покемону для Мега-эволюции в бою!",
+          "price_en": "180 Mega Shards",
+          "why_en": "Mega Stone — give to the matching Pokémon to Mega Evolve in battle!"
+        },
+        {
+          "id": 759,
+          "ru": "Шарпедонит",
+          "en": "Sharpedonite",
+          "cat": "mega",
+          "price": "180 Мега-осколков",
+          "why": "Мега-камень — дай в руки нужному покемону для Мега-эволюции в бою!",
+          "price_en": "180 Mega Shards",
+          "why_en": "Mega Stone — give to the matching Pokémon to Mega Evolve in battle!"
+        },
+        {
+          "id": 676,
+          "ru": "Гьярадозит",
+          "en": "Gyaradosite",
+          "cat": "mega",
+          "price": "240 Мега-осколков",
+          "why": "Мега-камень — дай в руки нужному покемону для Мега-эволюции в бою!",
+          "price_en": "240 Mega Shards",
+          "why_en": "Mega Stone — give to the matching Pokémon to Mega Evolve in battle!"
+        },
+        {
+          "id": 673,
+          "ru": "Люкарионит",
+          "en": "Lucarionite",
+          "cat": "mega",
+          "price": "240 Мега-осколков",
+          "why": "Мега-камень — дай в руки нужному покемону для Мега-эволюции в бою!",
+          "price_en": "240 Mega Shards",
+          "why_en": "Mega Stone — give to the matching Pokémon to Mega Evolve in battle!"
+        },
+        {
+          "id": 680,
+          "ru": "Геракронит",
+          "en": "Heracronite",
+          "cat": "mega",
+          "price": "240 Мега-осколков",
+          "why": "Мега-камень — дай в руки нужному покемону для Мега-эволюции в бою!",
+          "price_en": "240 Mega Shards",
+          "why_en": "Mega Stone — give to the matching Pokémon to Mega Evolve in battle!"
+        },
+        {
+          "id": 672,
+          "ru": "Аэродактилит",
+          "en": "Aerodactylite",
+          "cat": "mega",
+          "price": "240 Мега-осколков",
+          "why": "Мега-камень — дай в руки нужному покемону для Мега-эволюции в бою!",
+          "price_en": "240 Mega Shards",
+          "why_en": "Mega Stone — give to the matching Pokémon to Mega Evolve in battle!"
+        },
+        {
+          "id": 2573,
+          "ru": "Илектроссит",
+          "en": "Eelektrossite",
+          "cat": "mega",
+          "price": "240 Мега-осколков",
+          "why": "Мега-камень — дай в руки нужному покемону для Мега-эволюции в бою!",
+          "price_en": "240 Mega Shards",
+          "why_en": "Mega Stone — give to the matching Pokémon to Mega Evolve in battle!"
+        },
+        {
+          "id": 763,
+          "ru": "Глалитит",
+          "en": "Glalitite",
+          "cat": "mega",
+          "price": "240 Мега-осколков",
+          "why": "Мега-камень — дай в руки нужному покемону для Мега-эволюции в бою!",
+          "price_en": "240 Mega Shards",
+          "why_en": "Mega Stone — give to the matching Pokémon to Mega Evolve in battle!"
+        },
+        {
+          "id": 671,
+          "ru": "Пинсирит",
+          "en": "Pinsirite",
+          "cat": "mega",
+          "price": "240 Мега-осколков",
+          "why": "Мега-камень — дай в руки нужному покемону для Мега-эволюции в бою!",
+          "price_en": "240 Mega Shards",
+          "why_en": "Mega Stone — give to the matching Pokémon to Mega Evolve in battle!"
+        },
+        {
+          "id": 2587,
+          "ru": "Фалинксит",
+          "en": "Falinksite",
+          "cat": "mega",
+          "price": "240 Мега-осколков",
+          "why": "Мега-камень — дай в руки нужному покемону для Мега-эволюции в бою!",
+          "price_en": "240 Mega Shards",
+          "why_en": "Mega Stone — give to the matching Pokémon to Mega Evolve in battle!"
+        },
+        {
+          "id": 2571,
+          "ru": "Сколипит",
+          "en": "Scolipite",
+          "cat": "mega",
+          "price": "240 Мега-осколков",
+          "why": "Мега-камень — дай в руки нужному покемону для Мега-эволюции в бою!",
+          "price_en": "240 Mega Shards",
+          "why_en": "Mega Stone — give to the matching Pokémon to Mega Evolve in battle!"
+        },
+        {
+          "id": 657,
+          "ru": "Гардевуарит",
+          "en": "Gardevoirite",
+          "cat": "mega",
+          "price": "240 Мега-осколков",
+          "why": "Мега-камень — дай в руки нужному покемону для Мега-эволюции в бою!",
+          "price_en": "240 Mega Shards",
+          "why_en": "Mega Stone — give to the matching Pokémon to Mega Evolve in battle!"
+        },
+        {
+          "id": 756,
+          "ru": "Галладит",
+          "en": "Galladite",
+          "cat": "mega",
+          "price": "240 Мега-осколков",
+          "why": "Мега-камень — дай в руки нужному покемону для Мега-эволюции в бою!",
+          "price_en": "240 Mega Shards",
+          "why_en": "Mega Stone — give to the matching Pokémon to Mega Evolve in battle!"
+        },
+        {
+          "id": 2565,
+          "ru": "Скарморит",
+          "en": "Skarmorite",
+          "cat": "mega",
+          "price": "240 Мега-осколков",
+          "why": "Мега-камень — дай в руки нужному покемону для Мега-эволюции в бою!",
+          "price_en": "240 Mega Shards",
+          "why_en": "Mega Stone — give to the matching Pokémon to Mega Evolve in battle!"
+        },
+        {
+          "id": 2559,
+          "ru": "Клефаблит",
+          "en": "Clefablite",
+          "cat": "mega",
+          "price": "240 Мега-осколков",
+          "why": "Мега-камень — дай в руки нужному покемону для Мега-эволюции в бою!",
+          "price_en": "240 Mega Shards",
+          "why_en": "Mega Stone — give to the matching Pokémon to Mega Evolve in battle!"
+        },
+        {
+          "id": 2582,
+          "ru": "Драгалгит",
+          "en": "Dragalgite",
+          "cat": "mega",
+          "price": "240 Мега-осколков",
+          "why": "Мега-камень — дай в руки нужному покемону для Мега-эволюции в бою!",
+          "price_en": "240 Mega Shards",
+          "why_en": "Mega Stone — give to the matching Pokémon to Mega Evolve in battle!"
+        },
+        {
+          "id": 2572,
+          "ru": "Скрафтинит",
+          "en": "Scraftinite",
+          "cat": "mega",
+          "price": "240 Мега-осколков",
+          "why": "Мега-камень — дай в руки нужному покемону для Мега-эволюции в бою!",
+          "price_en": "240 Mega Shards",
+          "why_en": "Mega Stone — give to the matching Pokémon to Mega Evolve in battle!"
+        },
+        {
+          "id": 2578,
+          "ru": "Пироарит",
+          "en": "Pyroarite",
+          "cat": "mega",
+          "price": "240 Мега-осколков",
+          "why": "Мега-камень — дай в руки нужному покемону для Мега-эволюции в бою!",
+          "price_en": "240 Mega Shards",
+          "why_en": "Mega Stone — give to the matching Pokémon to Mega Evolve in battle!"
+        },
+        {
+          "id": 2580,
+          "ru": "Маламарид",
+          "en": "Malamarite",
+          "cat": "mega",
+          "price": "240 Мега-осколков",
+          "why": "Мега-камень — дай в руки нужному покемону для Мега-эволюции в бою!",
+          "price_en": "240 Mega Shards",
+          "why_en": "Mega Stone — give to the matching Pokémon to Mega Evolve in battle!"
+        },
+        {
+          "id": 679,
+          "ru": "Алаказит",
+          "en": "Alakazite",
+          "cat": "mega",
+          "price": "360 Мега-осколков",
+          "why": "Мега-камень — дай в руки нужному покемону для Мега-эволюции в бою!",
+          "price_en": "360 Mega Shards",
+          "why_en": "Mega Stone — give to the matching Pokémon to Mega Evolve in battle!"
+        },
+        {
+          "id": 2585,
+          "ru": "Дрампанит",
+          "en": "Drampanite",
+          "cat": "mega",
+          "price": "360 Мега-осколков",
+          "why": "Мега-камень — дай в руки нужному покемону для Мега-эволюции в бою!",
+          "price_en": "360 Mega Shards",
+          "why_en": "Mega Stone — give to the matching Pokémon to Mega Evolve in battle!"
+        },
+        {
+          "id": 2570,
+          "ru": "Экскадрит",
+          "en": "Excadrite",
+          "cat": "mega",
+          "price": "360 Мега-осколков",
+          "why": "Мега-камень — дай в руки нужному покемону для Мега-эволюции в бою!",
+          "price_en": "360 Mega Shards",
+          "why_en": "Mega Stone — give to the matching Pokémon to Mega Evolve in battle!"
+        },
+        {
+          "id": 2574,
+          "ru": "Шанделюрит",
+          "en": "Chandelurite",
+          "cat": "mega",
+          "price": "360 Мега-осколков",
+          "why": "Мега-камень — дай в руки нужному покемону для Мега-эволюции в бою!",
+          "price_en": "360 Mega Shards",
+          "why_en": "Mega Stone — give to the matching Pokémon to Mega Evolve in battle!"
+        },
+        {
+          "id": 667,
+          "ru": "Аггронит",
+          "en": "Aggronite",
+          "cat": "mega",
+          "price": "360 Мега-осколков",
+          "why": "Мега-камень — дай в руки нужному покемону для Мега-эволюции в бою!",
+          "price_en": "360 Mega Shards",
+          "why_en": "Mega Stone — give to the matching Pokémon to Mega Evolve in battle!"
+        },
+        {
+          "id": 769,
+          "ru": "Саламенсит",
+          "en": "Salamencite",
+          "cat": "mega",
+          "price": "360 Мега-осколков",
+          "why": "Мега-камень — дай в руки нужному покемону для Мега-эволюции в бою!",
+          "price_en": "360 Mega Shards",
+          "why_en": "Mega Stone — give to the matching Pokémon to Mega Evolve in battle!"
+        },
+        {
+          "id": 758,
+          "ru": "Метагроссит",
+          "en": "Metagrossite",
+          "cat": "mega",
+          "price": "360 Мега-осколков",
+          "why": "Мега-камень — дай в руки нужному покемону для Мега-эволюции в бою!",
+          "price_en": "360 Mega Shards",
+          "why_en": "Mega Stone — give to the matching Pokémon to Mega Evolve in battle!"
+        },
+        {
+          "id": 2577,
+          "ru": "Грениндзит",
+          "en": "Greninjite",
+          "cat": "mega",
+          "price": "360 Мега-осколков",
+          "why": "Мега-камень — дай в руки нужному покемону для Мега-эволюции в бою!",
+          "price_en": "360 Mega Shards",
+          "why_en": "Mega Stone — give to the matching Pokémon to Mega Evolve in battle!"
+        },
+        {
+          "id": 2576,
+          "ru": "Дельфоксит",
+          "en": "Delphoxite",
+          "cat": "mega",
+          "price": "360 Мега-осколков",
+          "why": "Мега-камень — дай в руки нужному покемону для Мега-эволюции в бою!",
+          "price_en": "360 Mega Shards",
+          "why_en": "Mega Stone — give to the matching Pokémon to Mega Evolve in battle!"
+        },
+        {
+          "id": 2575,
+          "ru": "Чеснаутит",
+          "en": "Chesnaughtite",
+          "cat": "mega",
+          "price": "360 Мега-осколков",
+          "why": "Мега-камень — дай в руки нужному покемону для Мега-эволюции в бою!",
+          "price_en": "360 Mega Shards",
+          "why_en": "Mega Stone — give to the matching Pokémon to Mega Evolve in battle!"
+        }
+      ],
+      "name_en": "Quasartico Inc. (Mega Shard Exchange)",
+      "location_en": "Magenta Sector (northwest of Prism Tower)",
+      "unlock_en": "Mission 4 (new waves unlock with story progress)",
+      "currency_en": "Mega Shards",
+      "desc_en": "Exchange Mega Shards for 34 Mega Stones and Exp. Candies S/M/L."
+    },
+    {
+      "id": "shop-racine",
+      "zone_id": "shop-racine",
+      "icon": "🔧",
+      "name": "Racine Construction (Куклы Canari Plush & Постгейм)",
+      "location": "South Boulevard • Сектор Vert 7",
+      "unlock": "Миссия 5 (куклы) / Постгейм (боевые предметы)",
+      "currency": "Цветные винты / ₽",
+      "desc": "Обмен Цветных Винтов на плюшевых кукол Канари — они дают постоянные пассивные баффы (XP, деньги, шанс поимки, Мега-осколки, выживаемость). В постгейме также продают дубликаты топовых боевых предметов!",
+      "items": [
+        {
+          "id": 2620,
+          "ru": "Красная Плюшевая Канари",
+          "en": "Red Canari Plush",
+          "cat": "progress",
+          "price": "3 Винта (Ур.1)",
+          "why": "Кукла Канари (Красная, Ур.1): пассивно увеличивает получаемый опыт (XP) за бои и поимки!",
+          "price_en": "3 Screws (Lv.1)",
+          "why_en": "Canari Plush (Red, Lv.1): passively boosts XP gained from battles and catches!"
+        },
+        {
+          "id": 2621,
+          "ru": "Красная Плюшевая Канари",
+          "en": "Red Canari Plush",
+          "cat": "progress",
+          "price": "5 Винтов (Ур.2)",
+          "why": "Кукла Канари (Красная, Ур.2): ещё сильнее увеличивает получаемый опыт (XP)!",
+          "price_en": "5 Screws (Lv.2)",
+          "why_en": "Canari Plush (Red, Lv.2): stronger passive XP boost!"
+        },
+        {
+          "id": 2622,
+          "ru": "Красная Плюшевая Канари",
+          "en": "Red Canari Plush",
+          "cat": "progress",
+          "price": "8 Винтов (Ур.3)",
+          "why": "Кукла Канари (Красная, Ур.3): максимальный пассивный бонус к опыту (XP)!",
+          "price_en": "8 Screws (Lv.3)",
+          "why_en": "Canari Plush (Red, Lv.3): maximum passive XP bonus!"
+        },
+        {
+          "id": 2623,
+          "ru": "Золотая Плюшевая Канари",
+          "en": "Gold Canari Plush",
+          "cat": "progress",
+          "price": "3 Винта (Ур.1)",
+          "why": "Кукла Канари (Золотая, Ур.1): пассивно увеличивает призовые деньги (₽) за бои!",
+          "price_en": "3 Screws (Lv.1)",
+          "why_en": "Canari Plush (Gold, Lv.1): passively boosts prize money (₽) from battles!"
+        },
+        {
+          "id": 2624,
+          "ru": "Золотая Плюшевая Канари",
+          "en": "Gold Canari Plush",
+          "cat": "progress",
+          "price": "5 Винтов (Ур.2)",
+          "why": "Кукла Канари (Золотая, Ур.2): ещё больше призовых денег (₽) за бои!",
+          "price_en": "5 Screws (Lv.2)",
+          "why_en": "Canari Plush (Gold, Lv.2): even more prize money (₽) from battles!"
+        },
+        {
+          "id": 2625,
+          "ru": "Золотая Плюшевая Канари",
+          "en": "Gold Canari Plush",
+          "cat": "progress",
+          "price": "8 Винтов (Ур.3)",
+          "why": "Кукла Канари (Золотая, Ур.3): максимальный пассивный бонус к деньгам (₽)!",
+          "price_en": "8 Screws (Lv.3)",
+          "why_en": "Canari Plush (Gold, Lv.3): maximum passive money (₽) bonus!"
+        },
+        {
+          "id": 2626,
+          "ru": "Розовая Плюшевая Канари",
+          "en": "Pink Canari Plush",
+          "cat": "progress",
+          "price": "3 Винта (Ур.1)",
+          "why": "Кукла Канари (Розовая, Ур.1): пассивно увеличивает добычу Мега-осколков из кристаллов!",
+          "price_en": "3 Screws (Lv.1)",
+          "why_en": "Canari Plush (Pink, Lv.1): passively boosts Mega Shard drops from crystals!"
+        },
+        {
+          "id": 2627,
+          "ru": "Розовая Плюшевая Канари",
+          "en": "Pink Canari Plush",
+          "cat": "progress",
+          "price": "5 Винтов (Ур.2)",
+          "why": "Кукла Канари (Розовая, Ур.2): ещё больше Мега-осколков из кристаллов!",
+          "price_en": "5 Screws (Lv.2)",
+          "why_en": "Canari Plush (Pink, Lv.2): even more Mega Shards from crystals!"
+        },
+        {
+          "id": 2628,
+          "ru": "Розовая Плюшевая Канари",
+          "en": "Pink Canari Plush",
+          "cat": "progress",
+          "price": "8 Винтов (Ур.3)",
+          "why": "Кукла Канари (Розовая, Ур.3): максимальный фарм Мега-осколков!",
+          "price_en": "8 Screws (Lv.3)",
+          "why_en": "Canari Plush (Pink, Lv.3): maximum Mega Shard farming boost!"
+        },
+        {
+          "id": 2629,
+          "ru": "Зелёная Плюшевая Канари",
+          "en": "Green Canari Plush",
+          "cat": "progress",
+          "price": "3 Винта (Ур.1)",
+          "why": "Кукла Канари (Зелёная, Ур.1): повышает выживаемость тренера (меньше шанс потерять сознание от атак).",
+          "price_en": "3 Screws (Lv.1)",
+          "why_en": "Canari Plush (Green, Lv.1): increases trainer survivability (less chance of blacking out)."
+        },
+        {
+          "id": 2630,
+          "ru": "Зелёная Плюшевая Канари",
+          "en": "Green Canari Plush",
+          "cat": "progress",
+          "price": "5 Винтов (Ур.2)",
+          "why": "Кукла Канари (Зелёная, Ур.2): ещё выше выживаемость тренера в опасных зонах.",
+          "price_en": "5 Screws (Lv.2)",
+          "why_en": "Canari Plush (Green, Lv.2): further increases trainer survivability in dangerous zones."
+        },
+        {
+          "id": 2631,
+          "ru": "Зелёная Плюшевая Канари",
+          "en": "Green Canari Plush",
+          "cat": "progress",
+          "price": "8 Винтов (Ур.3)",
+          "why": "Кукла Канари (Зелёная, Ур.3): максимальная защита тренера от нокаута.",
+          "price_en": "8 Screws (Lv.3)",
+          "why_en": "Canari Plush (Green, Lv.3): maximum trainer blackout protection."
+        },
+        {
+          "id": 2632,
+          "ru": "Синяя Плюшевая Канари",
+          "en": "Blue Canari Plush",
+          "cat": "progress",
+          "price": "3 Винта (Ур.1)",
+          "why": "Кукла Канари (Синяя, Ур.1): пассивно повышает шанс поимки всех покемонов!",
+          "price_en": "3 Screws (Lv.1)",
+          "why_en": "Canari Plush (Blue, Lv.1): passively boosts catch rate for all Pokémon!"
+        },
+        {
+          "id": 2633,
+          "ru": "Синяя Плюшевая Канари",
+          "en": "Blue Canari Plush",
+          "cat": "progress",
+          "price": "5 Винтов (Ур.2)",
+          "why": "Кукла Канари (Синяя, Ур.2): ещё выше шанс поимки покемонов!",
+          "price_en": "5 Screws (Lv.2)",
+          "why_en": "Canari Plush (Blue, Lv.2): higher passive catch rate boost!"
+        },
+        {
+          "id": 2634,
+          "ru": "Синяя Плюшевая Канари",
+          "en": "Blue Canari Plush",
+          "cat": "progress",
+          "price": "8 Винтов (Ур.3)",
+          "why": "Кукла Канари (Синяя, Ур.3): максимальный пассивный бонус к шансу поимки!",
+          "price_en": "8 Screws (Lv.3)",
+          "why_en": "Canari Plush (Blue, Lv.3): maximum passive catch rate bonus!"
+        },
+        {
+          "id": 234,
+          "ru": "Объедки",
+          "en": "Leftovers",
+          "cat": "battle",
+          "price": "Постгейм (₽)",
+          "why": "В руки: восстанавливает ~6% HP каждые несколько секунд. Топовый предмет для танков!",
+          "price_en": "Postgame (₽)",
+          "why_en": "Held: restores ~6% HP every few seconds. Top-tier item for bulky tanks!"
+        },
+        {
+          "id": 270,
+          "ru": "Сфера Жизни",
+          "en": "Life Orb",
+          "cat": "battle",
+          "price": "Постгейм (₽)",
+          "why": "В руки: +30% к урону ВСЕХ атак, но отнимает 10% HP за удар. Максимальный ДПС в игре!",
+          "price_en": "Postgame (₽)",
+          "why_en": "Held: +30% damage to ALL attacks at the cost of 10% HP recoil per hit. Highest DPS item in the game!"
+        },
+        {
+          "id": 275,
+          "ru": "Фокусный Пояс",
+          "en": "Focus Sash",
+          "cat": "battle",
+          "price": "Постгейм (₽)",
+          "why": "В руки (одноразовый): если у покемона полное HP, он гарантированно переживёт ваншот с 1 HP! Спасает на жёстких боссах.",
+          "price_en": "Postgame (₽)",
+          "why_en": "Held (single-use): at full HP, guarantees surviving a KO hit with 1 HP! Lifesaver on tough bosses."
+        },
+        {
+          "id": 268,
+          "ru": "Пояс Эксперта",
+          "en": "Expert Belt",
+          "cat": "battle",
+          "price": "Постгейм (₽)",
+          "why": "В руки: +20% к урону всех суперэффективных (×2 / ×4) атак! Офигенный предмет для покемонов с широким покрытием.",
+          "price_en": "Postgame (₽)",
+          "why_en": "Held: +20% damage to all super-effective (×2 / ×4) moves! Awesome for wide-coverage attackers."
+        },
+        {
+          "id": 233,
+          "ru": "Металлическое Покрытие",
+          "en": "Metal Coat",
+          "cat": "evo",
+          "price": "Постгейм (₽)",
+          "why": "Предмет эволюции (дать в руки при обмене) + буст Стальных атак ×1.2. Эволюционирует Onix → Steelix и Scyther → Scizor.",
+          "price_en": "Postgame (₽)",
+          "why_en": "Evolution item (hold when trading) + boosts Steel moves ×1.2. Evolves Onix → Steelix & Scyther → Scizor."
+        },
+        {
+          "id": 221,
+          "ru": "Королевский Камень",
+          "en": "King's Rock",
+          "cat": "evo",
+          "price": "Постгейм (₽)",
+          "why": "Предмет эволюции (дать в руки при обмене). Эволюционирует Slowpoke → Slowking.",
+          "price_en": "Postgame (₽)",
+          "why_en": "Evolution item (hold when trading). Evolves Slowpoke → Slowking."
+        }
+      ],
+      "name_en": "Racine Construction (Canari Plush & Postgame)",
+      "location_en": "South Boulevard • Vert Sector 7",
+      "unlock_en": "Mission 5 (Plushies) / Postgame (Battle Items)",
+      "currency_en": "Colorful Screws / ₽",
+      "desc_en": "Trade Colorful Screws for Canari Plushies that grant permanent passive buffs (XP, money, catch rate, Mega Shards, survivability). Also sells top battle items in postgame!"
+    },
+    {
+      "id": "shop-pokeball",
+      "zone_id": "shop-pokeball",
+      "icon": "🔴",
+      "name": "Бутик Покеболов (Poké Ball Boutique)",
+      "location": "Autumnal Avenue • Сектор Rouge",
+      "unlock": "Миссия 5",
+      "currency": "₽ (Деньги)",
+      "desc": "Спец-магазин редких покеболов (Quick Ball, Dusk Ball, Luxury Ball, Timer Ball и др.), которых нет в обычных Покецентрах.",
+      "items": [
+        {
+          "id": 14,
+          "ru": "Хил Болл",
+          "en": "Heal Ball",
+          "cat": "ball",
+          "price": "300 ₽",
+          "why": "Полностью лечит HP и статусы покемона сразу после поимки.",
+          "why_en": "Fully heals HP and status conditions immediately upon capture."
+        },
+        {
+          "id": 6,
+          "ru": "Нет Болл",
+          "en": "Net Ball",
+          "cat": "ball",
+          "price": "1 000 ₽",
+          "why": "×3.5 шанс поимки для Водных (Water) и Жуков (Bug).",
+          "why_en": "×3.5 catch rate for Water and Bug types."
+        },
+        {
+          "id": 8,
+          "ru": "Нест Болл",
+          "en": "Nest Ball",
+          "cat": "ball",
+          "price": "1 000 ₽",
+          "why": "Усиленный шанс на низкоуровневых покемонов.",
+          "why_en": "Higher catch rate on lower-level Pokémon."
+        },
+        {
+          "id": 7,
+          "ru": "Дайв Болл",
+          "en": "Dive Ball",
+          "cat": "ball",
+          "price": "1 000 ₽",
+          "why": "×3.5 шанс поимки для покемонов в воде.",
+          "why_en": "×3.5 catch rate for Pokémon in water."
+        },
+        {
+          "id": 13,
+          "ru": "Даск Болл",
+          "en": "Dusk Ball",
+          "cat": "ball",
+          "price": "1 000 ₽",
+          "why": "Топ-болл ночью и в тёмных/подземных зонах (×3 шанс поимки).",
+          "why_en": "Best ball at night and in dark/underground areas (×3 catch rate)."
+        },
+        {
+          "id": 10,
+          "ru": "Таймер Болл",
+          "en": "Timer Ball",
+          "cat": "ball",
+          "price": "1 000 ₽",
+          "why": "Усиливается в затяжных боях (до ×4 шанса поимки).",
+          "why_en": "Gets stronger in longer battles (up to ×4 catch rate)."
+        },
+        {
+          "id": 15,
+          "ru": "Квик Болл",
+          "en": "Quick Ball",
+          "cat": "ball",
+          "price": "1 000 ₽",
+          "why": "Топ-болл на первый бросок в начале боя (×5 шанс поимки сразу!).",
+          "why_en": "Best turn-1 ball at the start of battle (×5 catch rate immediately!)."
+        },
+        {
+          "id": 9,
+          "ru": "Рипит Болл",
+          "en": "Repeat Ball",
+          "cat": "ball",
+          "price": "1 000 ₽",
+          "why": "×3.5 шанс поимки для видов, которые уже есть в Покедексе (удобно фармить IV/Шайни).",
+          "why_en": "×3.5 catch rate for species already registered in Pokédex (great for IV/Shiny farming)."
+        },
+        {
+          "id": 11,
+          "ru": "Лакшери Болл",
+          "en": "Luxury Ball",
+          "cat": "ball",
+          "price": "3 000 ₽",
+          "why": "Ускоряет прокачку Дружбы (Friendship) у пойманного покемона!",
+          "why_en": "Speeds up Friendship gain for the caught Pokémon!"
+        },
+        {
+          "id": 12,
+          "ru": "Премьер Болл",
+          "en": "Premier Ball",
+          "cat": "ball",
+          "price": "200 ₽",
+          "why": "Стильный белый коллекционный покебол (шанс как у обычного).",
+          "why_en": "Sleek white collector's Poké Ball (standard catch rate)."
+        }
+      ],
+      "name_en": "Poké Ball Boutique",
+      "location_en": "Autumnal Avenue • Rouge Sector",
+      "unlock_en": "Mission 5",
+      "currency_en": "₽ (Pokédollars)",
+      "desc_en": "Specialty shop for rare Poké Balls (Quick Ball, Dusk Ball, Luxury Ball, Timer Ball, etc.) unavailable at regular Poké Centers."
+    },
+    {
+      "id": "pokecenter-mart",
+      "zone_id": "hotel-z",
+      "icon": "🏥",
+      "name": "Покецентры (Poké Mart)",
+      "location": "Любой Покецентр по всему Люмиосу",
+      "unlock": "Старт (товары расширяются с рангом Z-A Royale)",
+      "currency": "₽ (Деньги)",
+      "desc": "Базовые покеболы, зелья, воскрешалки, лекарства от статусов и витамины. Здесь же продаются все сокровища (грибы, жемчуг, самородки).",
+      "items": [
+        {
+          "id": 4,
+          "ru": "Покебол",
+          "en": "Poké Ball",
+          "cat": "ball",
+          "price": "100 ₽",
+          "why": "Базовый покебол (×1 к шансу поимки).",
+          "why_en": "Standard Poké Ball (×1 catch rate)."
+        },
+        {
+          "id": 3,
+          "ru": "Грейт Болл",
+          "en": "Great Ball",
+          "cat": "ball",
+          "price": "300 ₽",
+          "why": "Хороший покебол (×1.5 к шансу поимки).",
+          "why_en": "Reliable Poké Ball (×1.5 catch rate)."
+        },
+        {
+          "id": 2,
+          "ru": "Ультра Болл",
+          "en": "Ultra Ball",
+          "cat": "ball",
+          "price": "600 ₽",
+          "why": "Отличный покебол (×2 к шансу поимки) — основной рабочий болл.",
+          "why_en": "Great everyday Poké Ball (×2 catch rate)."
+        },
+        {
+          "id": 17,
+          "ru": "Зелье",
+          "en": "Potion",
+          "cat": "med",
+          "price": "150 ₽",
+          "why": "Восстанавливает 20 HP.",
+          "why_en": "Restores 20 HP."
+        },
+        {
+          "id": 26,
+          "ru": "Супер Зелье",
+          "en": "Super Potion",
+          "cat": "med",
+          "price": "400 ₽",
+          "why": "Восстанавливает 60 HP.",
+          "why_en": "Restores 60 HP."
+        },
+        {
+          "id": 25,
+          "ru": "Гипер Зелье",
+          "en": "Hyper Potion",
+          "cat": "med",
+          "price": "600 ₽",
+          "why": "Восстанавливает 120 HP.",
+          "why_en": "Restores 120 HP."
+        },
+        {
+          "id": 24,
+          "ru": "Макс Зелье",
+          "en": "Max Potion",
+          "cat": "med",
+          "price": "1 200 ₽",
+          "why": "Полностью восстанавливает HP.",
+          "why_en": "Fully restores HP."
+        },
+        {
+          "id": 23,
+          "ru": "Полное Восстановление",
+          "en": "Full Restore",
+          "cat": "med",
+          "price": "1 500 ₽",
+          "why": "Полностью восстанавливает HP и снимает все статусы.",
+          "why_en": "Fully restores HP and cures all status conditions."
+        },
+        {
+          "id": 28,
+          "ru": "Оживление",
+          "en": "Revive",
+          "cat": "med",
+          "price": "800 ₽",
+          "why": "Воскрешает нокаутированного покемона с 50% HP.",
+          "why_en": "Revives a fainted Pokémon with 50% HP."
+        },
+        {
+          "id": 18,
+          "ru": "Антидот",
+          "en": "Antidote",
+          "cat": "med",
+          "price": "100 ₽",
+          "why": "Снимает Отравление (Poison).",
+          "why_en": "Cures Poison."
+        },
+        {
+          "id": 22,
+          "ru": "Лечение Паралича",
+          "en": "Paralyze Heal",
+          "cat": "med",
+          "price": "100 ₽",
+          "why": "Снимает Паралич (Paralysis).",
+          "why_en": "Cures Paralysis."
+        },
+        {
+          "id": 19,
+          "ru": "Лечение Ожога",
+          "en": "Burn Heal",
+          "cat": "med",
+          "price": "100 ₽",
+          "why": "Снимает Ожог (Burn).",
+          "why_en": "Cures Burn."
+        },
+        {
+          "id": 20,
+          "ru": "Лечение Льда",
+          "en": "Ice Heal",
+          "cat": "med",
+          "price": "100 ₽",
+          "why": "Снимает Заморозку (Freeze).",
+          "why_en": "Cures Freeze."
+        },
+        {
+          "id": 21,
+          "ru": "Пробуждение",
+          "en": "Awakening",
+          "cat": "med",
+          "price": "100 ₽",
+          "why": "Будит от Сна (Sleep).",
+          "why_en": "Wakes a Pokémon from Sleep."
+        },
+        {
+          "id": 27,
+          "ru": "Полное Исцеление",
+          "en": "Full Heal",
+          "cat": "med",
+          "price": "200 ₽",
+          "why": "Снимает любой негативный статус.",
+          "why_en": "Cures any status condition."
+        },
+        {
+          "id": 45,
+          "ru": "HP Ап",
+          "en": "HP Up",
+          "cat": "ev",
+          "price": "5 000 ₽",
+          "why": "Витамин: даёт +10 HP EV (увеличивает запас здоровья покемона).",
+          "why_en": "Vitamin: grants +10 HP EV (boosts max HP)."
+        },
+        {
+          "id": 46,
+          "ru": "Протеин",
+          "en": "Protein",
+          "cat": "ev",
+          "price": "5 000 ₽",
+          "why": "Витамин: даёт +10 ATK EV (увеличивает физическую атаку).",
+          "why_en": "Vitamin: grants +10 ATK EV (boosts Physical Attack)."
+        },
+        {
+          "id": 47,
+          "ru": "Железо",
+          "en": "Iron",
+          "cat": "ev",
+          "price": "5 000 ₽",
+          "why": "Витамин: даёт +10 DEF EV (увеличивает физическую защиту).",
+          "why_en": "Vitamin: grants +10 DEF EV (boosts Physical Defense)."
+        },
+        {
+          "id": 49,
+          "ru": "Кальций",
+          "en": "Calcium",
+          "cat": "ev",
+          "price": "5 000 ₽",
+          "why": "Витамин: даёт +10 SPA EV (увеличивает специальную атаку).",
+          "why_en": "Vitamin: grants +10 SPA EV (boosts Special Attack)."
+        },
+        {
+          "id": 52,
+          "ru": "Цинк",
+          "en": "Zinc",
+          "cat": "ev",
+          "price": "5 000 ₽",
+          "why": "Витамин: даёт +10 SPD EV (увеличивает специальную защиту).",
+          "why_en": "Vitamin: grants +10 SPD EV (boosts Special Defense)."
+        },
+        {
+          "id": 48,
+          "ru": "Карбос",
+          "en": "Carbos",
+          "cat": "ev",
+          "price": "5 000 ₽",
+          "why": "Витамин: даёт +10 SPE EV (увеличивает скорость).",
+          "why_en": "Vitamin: grants +10 SPE EV (boosts Speed)."
+        }
+      ],
+      "name_en": "Poké Centers (Poké Mart)",
+      "location_en": "Any Poké Center across Lumiose City",
+      "unlock_en": "Start (stock expands with Z-A Royale rank)",
+      "currency_en": "₽ (Pokédollars)",
+      "desc_en": "Standard Poké Balls, Potions, Revives, status heals, and Vitamins. Also where you sell treasures (mushrooms, pearls, nuggets)."
+    },
+    {
+      "id": "shop-mints-rouge1",
+      "zone_id": "shop-mints-rouge1",
+      "icon": "🌿",
+      "name": "Рынки Мяты (ATK / DEF / SPA / SPD / SPE)",
+      "location": "Rouge Sector 1 (ATK/DEF/SPA/SPD) и Vert Sector 6 (SPE)",
+      "unlock": "Миссия 5",
+      "currency": "20 000 ₽",
+      "desc": "Уличные цветочные лавки со всеми мятами смены характера (+10% к одному стату / −10% к другому).",
+      "items": [
+        {
+          "id": 1232,
+          "ru": "Твёрдая Мята (ATK↑ / SPA↓)",
+          "en": "Adamant Mint",
+          "cat": "mint",
+          "price": "20 000 ₽",
+          "why": "Топ для чистых физ. дамагеров. Продаётся в Rouge Sector 1 и Rouge Sector 6.",
+          "why_en": "Top pick for pure physical attackers. Sold in Rouge Sector 1 & Rouge Sector 6."
+        },
+        {
+          "id": 1240,
+          "ru": "Скромная Мята (SPA↑ / ATK↓)",
+          "en": "Modest Mint",
+          "cat": "mint",
+          "price": "20 000 ₽",
+          "why": "Топ для чистых спец. дамагеров. Продаётся в Rouge Sector 1 и Rouge Sector 6.",
+          "why_en": "Top pick for pure special attackers. Sold in Rouge Sector 1 & Rouge Sector 6."
+        },
+        {
+          "id": 1249,
+          "ru": "Весёлая Мята (SPE↑ / SPA↓)",
+          "en": "Jolly Mint",
+          "cat": "mint",
+          "price": "20 000 ₽",
+          "why": "Топ для быстрых физ. дамагеров. Продаётся ТОЛЬКО в Vert Sector 6!",
+          "why_en": "Top pick for fast physical attackers. Sold ONLY in Vert Sector 6!"
+        },
+        {
+          "id": 1247,
+          "ru": "Робкая Мята (SPE↑ / ATK↓)",
+          "en": "Timid Mint",
+          "cat": "mint",
+          "price": "20 000 ₽",
+          "why": "Топ для быстрых спец. дамагеров. Продаётся ТОЛЬКО в Vert Sector 6!",
+          "why_en": "Top pick for fast special attackers. Sold ONLY in Vert Sector 6!"
+        },
+        {
+          "id": 1235,
+          "ru": "Смелая / Озорная / Мягкая и др. мяты (+DEF / +SPD)",
+          "en": "Bold / Impish / Calm / Careful Mint",
+          "cat": "mint",
+          "price": "20 000 ₽",
+          "why": "Для танков и брузеров. Продаются в Rouge Sector 1 (4 цветочные лавки).",
+          "why_en": "Great for tanks and bruisers. Sold in Rouge Sector 1 (4 flower stalls)."
+        }
+      ],
+      "name_en": "Mint Stalls (ATK / DEF / SPA / SPD / SPE)",
+      "location_en": "Rouge Sector 1 (ATK/DEF/SPA/SPD) & Vert Sector 6 (SPE)",
+      "unlock_en": "Mission 5",
+      "currency_en": "20,000 ₽",
+      "desc_en": "Street flower stalls selling all Nature Mints (+10% to one stat / −10% to another)."
+    },
+    {
+      "id": "shop-berries",
+      "zone_id": "shop-berries",
+      "icon": "🍇",
+      "name": "Ягодные лавки (Berry Stalls)",
+      "location": "Magenta Sector 6 и уличные рынки",
+      "unlock": "Миссия 5",
+      "currency": "200–800 ₽",
+      "desc": "Ягоды для авто-хила и снятия статусов в бою, а также ягоды дружбы (Pomeg–Tamato — быстро качают Friendship для эволюции Riolu, Eevee, Pichu, Budew!).",
+      "items": [
+        {
+          "id": 158,
+          "ru": "Ягода Ситрус",
+          "en": "Sitrus Berry",
+          "cat": "battle",
+          "price": "500 ₽",
+          "why": "В руки: автоматически восстанавливает 25% HP, когда здоровье падает ниже 50%.",
+          "why_en": "Held: automatically restores 25% HP when health drops below 50%."
+        },
+        {
+          "id": 157,
+          "ru": "Ягода Лам",
+          "en": "Lum Berry",
+          "cat": "battle",
+          "price": "800 ₽",
+          "why": "В руки: автоматически снимает любой статус (сон, паралич, ожог, яд) 1 раз за бой.",
+          "why_en": "Held: automatically cures any status condition (Sleep, Paralysis, Burn, Poison) once per battle."
+        },
+        {
+          "id": 169,
+          "ru": "Ягоды Дружбы (Pomeg / Kelpsy / Qualot / Hondew / Grepa / Tamato)",
+          "en": "Friendship Berries",
+          "cat": "progress",
+          "price": "500 ₽",
+          "why": "Скармливаешь покемону → мгновенно бустит Дружбу (Friendship) для эволюции!",
+          "why_en": "Feed to a Pokémon to quickly raise Friendship for evolution!"
+        }
+      ],
+      "name_en": "Berry Stalls",
+      "location_en": "Magenta Sector 6 & street markets",
+      "unlock_en": "Mission 5",
+      "currency_en": "200–800 ₽",
+      "desc_en": "Berries for auto-healing and status cure in battle, plus Friendship Berries (Pomeg–Tamato — fast Friendship grinding for Riolu, Eevee, Pichu, Budew!)."
+    },
+    {
+      "id": "shop-dojo",
+      "zone_id": "shop-dojo",
+      "icon": "🥋",
+      "name": "Justice Dojo (Hyper Training & Plus Moves)",
+      "location": "Сектор Vert / Jaune District",
+      "unlock": "Сюжет / Lv.50+ для IV",
+      "currency": "Крышки / Семя Мастерства",
+      "desc": "Тренировочный зал: прокачка любого приёма до усиленного Plus Move за Семя Мастерства и Hyper Training (поднятие IV до 31) за Крышки!",
+      "items": [
+        {
+          "id": 2558,
+          "ru": "Прокачка приёма → Plus Move",
+          "en": "Seed of Mastery",
+          "cat": "progress",
+          "price": "1 Семя Мастерства",
+          "why": "Делает любой выученный приём усиленным Plus Move (×1.2 / ×1.3 урона в бою)!",
+          "price_en": "1 Seed of Mastery",
+          "why_en": "Upgrades any learned move into a Plus Move C+ (×1.2 / ×1.3 damage in battle)!"
+        },
+        {
+          "id": 795,
+          "ru": "Hyper Training (1 стат → 31 IV)",
+          "en": "Bottle Cap",
+          "cat": "progress",
+          "price": "1 Серебряная Крышка",
+          "why": "Серебряная крышка — в Justice Dojo (Hyper Training, с Lv.50) поднимает ОДИН выбранный IV до максимума 31!",
+          "price_en": "1 Bottle Cap",
+          "why_en": "Bottle Cap — at Justice Dojo (Hyper Training, Lv.50+) maxes ONE chosen IV stat to 31!"
+        },
+        {
+          "id": 796,
+          "ru": "Hyper Training (все 6 статов → 31 IV)",
+          "en": "Gold Bottle Cap",
+          "cat": "progress",
+          "price": "1 Золотая Крышка",
+          "why": "Золотая крышка — в Justice Dojo (Hyper Training, с Lv.50) поднимает ВСЕ 6 IV сразу до 31!",
+          "price_en": "1 Gold Bottle Cap",
+          "why_en": "Gold Bottle Cap — at Justice Dojo (Hyper Training, Lv.50+) maxes ALL 6 IVs to 31 at once!"
+        }
+      ],
+      "name_en": "Justice Dojo (Hyper Training & Plus Moves)",
+      "location_en": "Vert Sector / Jaune District",
+      "unlock_en": "Story / Lv.50+ for IVs",
+      "currency_en": "Bottle Caps / Seed of Mastery",
+      "desc_en": "Training hall: upgrade any move into a Plus Move C+ with a Seed of Mastery, or use Hyper Training (max IVs to 31) with Bottle Caps!"
+    }
+  ],
+  "evo_stones": [
+    {
+      "id": 82,
+      "ru": "Огненный Камень",
+      "en": "Fire Stone",
+      "where": "💎 Лавка Камней (Stone Emporium, с Миссии 5)",
+      "price": "3 000 ₽",
+      "method": "Использовать из сумки",
+      "zone_id": "stone-emporium",
+      "why": "Камень эволюции (использовать из сумки). Эволюционирует Eevee → Flareon, Pansear → Simisear.",
+      "evo_targets": [
+        133,
+        513
+      ],
+      "where_en": "💎 Stone Emporium (from Mission 5)",
+      "price_en": "3 000 ₽",
+      "method_en": "Use from Bag",
+      "why_en": "Evolution Stone (use from Bag). Evolves Eevee → Flareon, Pansear → Simisear."
+    },
+    {
+      "id": 84,
+      "ru": "Водный Камень",
+      "en": "Water Stone",
+      "where": "💎 Лавка Камней (Stone Emporium, с Миссии 5)",
+      "price": "3 000 ₽",
+      "method": "Использовать из сумки",
+      "zone_id": "stone-emporium",
+      "why": "Камень эволюции (использовать из сумки). Эволюционирует Staryu → Starmie, Eevee → Vaporeon, Panpour → Simipour.",
+      "evo_targets": [
+        120,
+        133,
+        515
+      ],
+      "where_en": "💎 Stone Emporium (from Mission 5)",
+      "price_en": "3 000 ₽",
+      "method_en": "Use from Bag",
+      "why_en": "Evolution Stone (use from Bag). Evolves Staryu → Starmie, Eevee → Vaporeon, Panpour → Simipour."
+    },
+    {
+      "id": 83,
+      "ru": "Громовой Камень",
+      "en": "Thunder Stone",
+      "where": "💎 Лавка Камней (Stone Emporium, с Миссии 5)",
+      "price": "3 000 ₽",
+      "method": "Использовать из сумки",
+      "zone_id": "stone-emporium",
+      "why": "Камень эволюции (использовать из сумки). Эволюционирует Pikachu → Raichu, Eevee → Jolteon, Eelektrik → Eelektross.",
+      "evo_targets": [
+        25,
+        133,
+        603
+      ],
+      "where_en": "💎 Stone Emporium (from Mission 5)",
+      "price_en": "3 000 ₽",
+      "method_en": "Use from Bag",
+      "why_en": "Evolution Stone (use from Bag). Evolves Pikachu → Raichu, Eevee → Jolteon, Eelektrik → Eelektross."
+    },
+    {
+      "id": 85,
+      "ru": "Листовой Камень",
+      "en": "Leaf Stone",
+      "where": "💎 Лавка Камней (Stone Emporium, с Миссии 5)",
+      "price": "3 000 ₽",
+      "method": "Использовать из сумки",
+      "zone_id": "stone-emporium",
+      "why": "Камень эволюции (использовать из сумки). Эволюционирует Weepinbell → Victreebel, Eevee → Leafeon, Pansage → Simisage.",
+      "evo_targets": [
+        70,
+        133,
+        511
+      ],
+      "where_en": "💎 Stone Emporium (from Mission 5)",
+      "price_en": "3 000 ₽",
+      "method_en": "Use from Bag",
+      "why_en": "Evolution Stone (use from Bag). Evolves Weepinbell → Victreebel, Eevee → Leafeon, Pansage → Simisage."
+    },
+    {
+      "id": 80,
+      "ru": "Солнечный Камень",
+      "en": "Sun Stone",
+      "where": "💎 Stone Emporium (с Постгейма / Миссия 39) или побочки и лут на крышах",
+      "price": "3 000 ₽ (постгейм)",
+      "method": "Использовать из сумки",
+      "zone_id": "stone-emporium",
+      "why": "Камень эволюции (использовать из сумки). Эволюционирует Helioptile → Heliolisk.",
+      "evo_targets": [
+        694
+      ],
+      "where_en": "💎 Stone Emporium (Postgame / Mission 39) or side quests & rooftop loot",
+      "price_en": "3,000 ₽ (postgame)",
+      "method_en": "Use from Bag",
+      "why_en": "Evolution Stone (use from Bag). Evolves Helioptile → Heliolisk."
+    },
+    {
+      "id": 81,
+      "ru": "Лунный Камень",
+      "en": "Moon Stone",
+      "where": "💎 Stone Emporium (с Постгейма / Миссия 39) или побочки и лут на крышах",
+      "price": "3 000 ₽ (постгейм)",
+      "method": "Использовать из сумки",
+      "zone_id": "stone-emporium",
+      "why": "Камень эволюции (использовать из сумки). Эволюционирует Clefairy → Clefable.",
+      "evo_targets": [
+        35
+      ],
+      "where_en": "💎 Stone Emporium (Postgame / Mission 39) or side quests & rooftop loot",
+      "price_en": "3,000 ₽ (postgame)",
+      "method_en": "Use from Bag",
+      "why_en": "Evolution Stone (use from Bag). Evolves Clefairy → Clefable."
+    },
+    {
+      "id": 107,
+      "ru": "Сияющий Камень",
+      "en": "Shiny Stone",
+      "where": "💎 Stone Emporium (с Постгейма / Миссия 39) или побочки и лут на крышах",
+      "price": "3 000 ₽ (постгейм)",
+      "method": "Использовать из сумки",
+      "zone_id": "stone-emporium",
+      "why": "Камень эволюции (использовать из сумки). Эволюционирует Roselia → Roserade, Floette → Florges.",
+      "evo_targets": [
+        315,
+        670
+      ],
+      "where_en": "💎 Stone Emporium (Postgame / Mission 39) or side quests & rooftop loot",
+      "price_en": "3,000 ₽ (postgame)",
+      "method_en": "Use from Bag",
+      "why_en": "Evolution Stone (use from Bag). Evolves Roselia → Roserade, Floette → Florges."
+    },
+    {
+      "id": 108,
+      "ru": "Сумрачный Камень",
+      "en": "Dusk Stone",
+      "where": "💎 Stone Emporium (с Постгейма / Миссия 39) или Side Mission 83 / лут на крышах",
+      "price": "3 000 ₽ (постгейм)",
+      "method": "Использовать из сумки",
+      "zone_id": "stone-emporium",
+      "why": "Камень эволюции (использовать из сумки). Эволюционирует Lampent → Chandelure, Doublade → Aegislash.",
+      "evo_targets": [
+        608,
+        680
+      ],
+      "where_en": "💎 Stone Emporium (Postgame / Mission 39) or Side Mission 83 / rooftop loot",
+      "price_en": "3,000 ₽ (postgame)",
+      "method_en": "Use from Bag",
+      "why_en": "Evolution Stone (use from Bag). Evolves Lampent → Chandelure, Doublade → Aegislash."
+    },
+    {
+      "id": 109,
+      "ru": "Рассветный Камень",
+      "en": "Dawn Stone",
+      "where": "💎 Stone Emporium (с Постгейма / Миссия 39) или побочки и лут на крышах",
+      "price": "3 000 ₽ (постгейм)",
+      "method": "Использовать из сумки",
+      "zone_id": "stone-emporium",
+      "why": "Камень эволюции (использовать из сумки). Эволюционирует самца Kirlia → Gallade и самку Snorunt → Froslass.",
+      "evo_targets": [
+        281,
+        361
+      ],
+      "where_en": "💎 Stone Emporium (Postgame / Mission 39) or side quests & rooftop loot",
+      "price_en": "3,000 ₽ (postgame)",
+      "method_en": "Use from Bag",
+      "why_en": "Evolution Stone (use from Bag). Evolves male Kirlia → Gallade and female Snorunt → Froslass."
+    },
+    {
+      "id": 849,
+      "ru": "Ледяной Камень",
+      "en": "Ice Stone",
+      "where": "💎 Stone Emporium (с Постгейма / Миссия 39) или побочки и лут на крышах",
+      "price": "3 000 ₽ (постгейм)",
+      "method": "Использовать из сумки",
+      "zone_id": "stone-emporium",
+      "why": "Камень эволюции (использовать из сумки). Эволюционирует Eevee → Glaceon.",
+      "evo_targets": [
+        133
+      ],
+      "where_en": "💎 Stone Emporium (Postgame / Mission 39) or side quests & rooftop loot",
+      "price_en": "3,000 ₽ (postgame)",
+      "method_en": "Use from Bag",
+      "why_en": "Evolution Stone (use from Bag). Evolves Eevee → Glaceon."
+    },
+    {
+      "id": 233,
+      "ru": "Металлическое Покрытие",
+      "en": "Metal Coat",
+      "where": "🔧 Побочный квест / Racine Construction (постгейм)",
+      "price": "Квест / ₽",
+      "method": "Дать в руки (обмен)",
+      "zone_id": "shop-racine",
+      "why": "Предмет эволюции (дать в руки при обмене) + буст Стальных атак ×1.2. Эволюционирует Onix → Steelix и Scyther → Scizor.",
+      "evo_targets": [
+        95,
+        123
+      ],
+      "where_en": "🔧 Side Quest / Racine Construction (postgame)",
+      "price_en": "Quest / ₽",
+      "method_en": "Hold while trading",
+      "why_en": "Evolution item (hold when trading) + boosts Steel moves ×1.2. Evolves Onix → Steelix & Scyther → Scizor."
+    },
+    {
+      "id": 221,
+      "ru": "Королевский Камень",
+      "en": "King’s Rock",
+      "where": "🔧 Побочный квест / Racine Construction (постгейм)",
+      "price": "Квест / ₽",
+      "method": "Дать в руки (обмен)",
+      "zone_id": "shop-racine",
+      "why": "Предмет эволюции (дать в руки при обмене). Эволюционирует Slowpoke → Slowking.",
+      "evo_targets": [
+        79
+      ],
+      "where_en": "🔧 Side Quest / Racine Construction (postgame)",
+      "price_en": "Quest / ₽",
+      "method_en": "Hold while trading",
+      "why_en": "Evolution item (hold when trading). Evolves Slowpoke → Slowking."
+    },
+    {
+      "id": 646,
+      "ru": "Взбитая Мечта",
+      "en": "Whipped Dream",
+      "where": "🎁 Побочные квесты / лут на крышах Люмиоса",
+      "price": "Квест / лут",
+      "method": "Дать в руки (обмен)",
+      "zone_id": "",
+      "why": "Предмет эволюции (дать в руки при обмене). Эволюционирует Swirlix → Slurpuff.",
+      "evo_targets": [
+        684
+      ],
+      "where_en": "🎁 Side Quests / Lumiose rooftop loot",
+      "price_en": "Quest / Loot",
+      "method_en": "Hold while trading",
+      "why_en": "Evolution item (hold when trading). Evolves Swirlix → Slurpuff."
+    },
+    {
+      "id": 647,
+      "ru": "Саше",
+      "en": "Sachet",
+      "where": "🎁 Побочные квесты / лут на крышах Люмиоса",
+      "price": "Квест / лут",
+      "method": "Дать в руки (обмен)",
+      "zone_id": "",
+      "why": "Предмет эволюции (дать в руки при обмене). Эволюционирует Spritzee → Aromatisse.",
+      "evo_targets": [
+        682
+      ],
+      "where_en": "🎁 Side Quests / Lumiose rooftop loot",
+      "price_en": "Quest / Loot",
+      "method_en": "Hold while trading",
+      "why_en": "Evolution item (hold when trading). Evolves Spritzee → Aromatisse."
+    },
+    {
+      "id": 1582,
+      "ru": "Галарийский Браслет",
+      "en": "Galarica Cuff",
+      "where": "🎁 Награда за побочный квест (Галарский Slowpoke)",
+      "price": "Квест",
+      "method": "Использовать из сумки (только Galarian Slowpoke)",
+      "zone_id": "",
+      "why": "Предмет эволюции (использовать из сумки). Эволюционирует Галарского Slowpoke → Galarian Slowbro!",
+      "evo_targets": [
+        79
+      ],
+      "where_en": "🎁 Side Quest reward (Galarian Slowpoke)",
+      "price_en": "Quest",
+      "method_en": "Use from Bag (Galarian Slowpoke only)",
+      "why_en": "Evolution item (use from Bag). Evolves Galarian Slowpoke → Galarian Slowbro!"
+    },
+    {
+      "id": 1592,
+      "ru": "Галарийский Венок",
+      "en": "Galarica Wreath",
+      "where": "🎁 Награда за побочный квест (Галарский Slowpoke)",
+      "price": "Квест",
+      "method": "Использовать из сумки (только Galarian Slowpoke)",
+      "zone_id": "",
+      "why": "Предмет эволюции (использовать из сумки). Эволюционирует Галарского Slowpoke → Galarian Slowking!",
+      "evo_targets": [
+        79
+      ],
+      "where_en": "🎁 Side Quest reward (Galarian Slowpoke)",
+      "price_en": "Quest",
+      "method_en": "Use from Bag (Galarian Slowpoke only)",
+      "why_en": "Evolution item (use from Bag). Evolves Galarian Slowpoke → Galarian Slowking!"
+    }
+  ]
+}
